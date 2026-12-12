@@ -1,0 +1,47 @@
+# Company exclusions for the filter tests: the example list in config.example/filters.yaml, switched on.
+companies:
+  - anduril
+  - palantir
+  - rtx
+  - raytheon
+  - lockheed martin
+  - northrop grumman
+  - general dynamics
+  - l3harris
+  - bae systems
+  - huntington ingalls
+  - leidos
+  - saic
+  - science applications international
+  - caci
+  - booz allen
+  - peraton
+  - mantech
+  - v2x
+  - amentum
+  - shield ai
+  - skydio
+  - aerovironment
+  - kratos
+  - elbit
+  - rheinmetall
+  - mbda
+  - saab
+  - sierra nevada
+  - general atomics
+  - mercury systems
+  - bluehalo
+  - epirus
+  - saronic
+  - castelion
+  - true anomaly
+  - scout ai
+  - chaos industries
+  - govcio
+  - johns hopkins applied physics
+  - the aerospace corporation
+  - "/^(?:the charles stark )?draper(?: laboratory)?$/" # not Draper Associates etc.
+  - /\bdefen[cs]e\b/
+  - /\bmilitary\b/
+  - /\bmunitions?\b/
+  - /\bmissiles?\b/

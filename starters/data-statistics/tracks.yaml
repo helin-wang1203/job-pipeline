@@ -1,0 +1,60 @@
+# Starter tracks for data science and statistics. `pnpm run pipeline init --starter data-statistics`
+# copies this to config/tracks.yaml; then make it yours. The keywords are a
+# starting point, not a complete list: watch what the digest misses and add to
+# them. Every key is explained in config.example/tracks.yaml, and the pattern
+# syntax in config.example/filters.yaml.
+tracks:
+  data_analytics:
+    label: "Data science & analytics"
+    covers: "data science, analytics, experimentation, and applied machine learning"
+    simplify_categories: [AI/ML/Data, "Data Science, AI & Machine Learning"]
+    title_keywords:
+      - data scientist
+      - data analyst
+      - analytics
+      - product analyst
+      - business intelligence
+      - machine learning
+      - decision scientist
+      - research analyst
+      - data science
+  statistics_quant:
+    label: "Statistics & quantitative research"
+    covers: "statistics, biostatistics, actuarial work, and quantitative research and trading"
+    simplify_categories: [Quant]
+    title_keywords:
+      - statistician
+      - statistical
+      - biostatistician
+      - biostatistics
+      - actuarial
+      - actuary
+      - quantitative researcher
+      - quantitative analyst
+      - quantitative trader
+      - quant
+      - econometrics
+      - operations research
+  data_engineering:
+    label: "Data engineering"
+    covers: "data pipelines, warehouses, and analytics engineering"
+    title_keywords:
+      - data engineer
+      - analytics engineer
+      - data platform
+      - data infrastructure
+      - etl
+      - database engineer
+
+# A posting is crossover (bridges tracks; listed first) when its title hits
+# both tracks of a pair, or any keyword appears in its title or description.
+crossover_track_pairs:
+  - [data_analytics, statistics_quant]
+crossover_keywords:
+  - causal inference
+  - experimentation platform
+  - clinical trial statistics
+# Roles that bridge tracks, as examples for the scoring model.
+crossover_examples:
+  - an analytics role that designs and analyzes its own experiments
+  - statistical modeling inside a data engineering team

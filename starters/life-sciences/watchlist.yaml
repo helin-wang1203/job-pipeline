@@ -1,0 +1,64 @@
+# Starter watchlist for life sciences (biology, biochemistry, biophysics). Each board answered with open postings on
+# 2026-12-11; companies change job boards, so run
+# `pnpm run pipeline check-watchlist` after copying, and add your own.
+# Sizes are approximate. Every key is explained in config.example/watchlist.yaml.
+#
+# Many employers in this field post on Workday, university, or government
+# sites, which the pipeline can't poll. Add those roles one at a time with
+# `pnpm run pipeline add --file <pasted posting>`.
+companies:
+  - name: Ginkgo Bioworks
+    ats: greenhouse
+    token: ginkgobioworks
+    tracks: [wet_lab, process_quality]
+    size: growth
+  - name: Recursion
+    ats: greenhouse
+    token: recursionpharmaceuticals
+    tracks: [computational_bio, wet_lab]
+    size: growth
+  - name: Twist Bioscience
+    ats: greenhouse
+    token: twistbioscience
+    tracks: [wet_lab, process_quality]
+    size: growth
+  - name: Natera
+    ats: greenhouse
+    token: natera
+    tracks: [wet_lab, computational_bio]
+    size: large
+  - name: Freenome
+    ats: greenhouse
+    token: freenome
+    tracks: [computational_bio, wet_lab]
+    size: growth
+  - name: Flatiron Health
+    ats: greenhouse
+    token: flatironhealth
+    tracks: [computational_bio]
+    size: growth
+  - name: Generate Biomedicines
+    ats: greenhouse
+    token: generatebiomedicines
+    tracks: [wet_lab, computational_bio]
+    size: startup
+  - name: Relay Therapeutics
+    ats: greenhouse
+    token: relaytherapeutics
+    tracks: [wet_lab, computational_bio]
+    size: startup
+  - name: Dyno Therapeutics
+    ats: greenhouse
+    token: dynotherapeutics
+    tracks: [computational_bio, wet_lab]
+    size: startup
+  - name: Arcadia Science
+    ats: greenhouse
+    token: arcadiascience
+    tracks: [wet_lab, computational_bio]
+    size: startup
+  - name: Enveda
+    ats: lever
+    token: enveda
+    tracks: [wet_lab, computational_bio]
+    size: startup

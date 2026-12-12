@@ -1,0 +1,323 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://boards.greenhouse.io/spacex/jobs/8696469002?gh_jid=8696469002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "internal_job_id": 6474868002,
+   "location": {
+    "name": "Bastrop, TX"
+   },
+   "metadata": [
+    {
+     "id": 4010460002,
+     "name": "Employment Type",
+     "value": "Regular",
+     "value_type": "single_select"
+    },
+    {
+     "id": 4026103002,
+     "name": "Discipline",
+     "value": "Engineering - Electrical",
+     "value_type": "single_select"
+    },
+    {
+     "id": 28070425002,
+     "name": "Program",
+     "value": [
+      "Starlink"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8696469002,
+   "updated_at": "2026-09-29T17:52:51-04:00",
+   "requisition_id": "6474868002",
+   "title": "New Graduate Engineer, Electrical - '26/'27 (Starlink)",
+   "company_name": "SpaceX",
+   "first_published": "2026-08-14T12:18:01-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&amp;nbsp;enabling human life on Mars.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;NEW GRADUATE ENGINEER, ELECTRICAL - &#39;26/&#39;27 (STARLINK)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Starlink believes in providing fast, reliable internet to serve populations with little or no connectivity. We design, build, launch, and operate the world&#39;s largest constellation of satellites, enabling us to operate a global internet network unbounded by traditional ground infrastructure limitations. Starlink also designs, builds, and delivers high-volume consumer hardware that allows users to connect to these satellites within minutes of unboxing, as well as our advanced gateways that we deploy regionally throughout the world. The root of SpaceX\u2019s success so far lies in our mission to keep all engineering and production in-house, which enables a tight feedback loop, nimble decision-making, and speedy deliverables. With millions of daily users worldwide already online, Starlink is a true game-changer and levels the playing field for those who were previously unconnected.&lt;/p&gt;\n&lt;p&gt;The Starlink facility in Bastrop is the newest and fastest growing site at SpaceX. With millions of square feet of manufacturing space, this site is currently responsible for the development and production of all terrestrial and next gen space hardware for Starlink.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;Below are a number of electrical teams that are eager to hire top engineering talent at the new graduate level:&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Board level design \u2013 Design, develop, and verify highly reliable electronics and customer products&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;RF &amp;amp; Antenna - Design, fabricate, and characterize prototypes of antennas, feed systems, and RF front ends for next-generation phased arrays, gateways, and consumer wireless products&lt;/li&gt;\n&lt;li&gt;Process \u2013 Implement advanced manufacturing processes spanning PCB fabrication, silicon packaging, solar-cell processing etc., ultimately cementing SpaceX as one of the leading in-house manufacturing entities in the United States&lt;/li&gt;\n&lt;li&gt;Test \u2013 Design, develop, and program novel and automated test solutions capable of testing tens of thousands of units each day&lt;/li&gt;\n&lt;li&gt;Reliability \u2013 Spearhead failure analysis and root cause efforts while partnering with design and production teams to ensure that all hardware that leaves our factory is successful and reliable in the real world&lt;/li&gt;\n&lt;li&gt;Controls - Lead creative, multi-disciplinary projects spanning machine design, robotics, motion systems, and factory health monitoring to form the innovative, high-rate factories that allow us to deliver internet to those that need it most&lt;/li&gt;\n&lt;li&gt;Compliance - Drive product-level compliance for EMC, radio, and wireless technologies, ensuring all regulatory requirements are met to facilitate global market access, brand protection, and product safety of Starlink&lt;/li&gt;\n&lt;li&gt;Facilities \u2013 Ensure the safety and efficiency of our electrical distribution systems by improving various factory systems site-wide, including substation, switchgear, power distribution, lighting, UPS, Motor Control Centers, VFDs, and generators&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;&amp;nbsp;&lt;/strong&gt;&lt;strong&gt;RESPONSIBILITIES:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Drive system trades, requirements capture, component selection, analysis, schematic capture, PCB layout, prototyping of complex electrical designs&lt;/li&gt;\n&lt;li&gt;Drive hardware bring-up, debugging, documentation, manufacturing, and test of complex electronics&lt;/li&gt;\n&lt;li&gt;Create simulation models of hardware to evaluate performance&lt;/li&gt;\n&lt;li&gt;Contribute towards pre-silicon verification, chip bring-up and post-silicon validation&lt;/li&gt;\n&lt;li&gt;Write automation software in python to interact with units under test, test equipment, instrumentation, and documentation systems&lt;/li&gt;\n&lt;li&gt;Provide engineering support for the design, operation, improvement, and troubleshooting of facility electrical components and systems&lt;/li&gt;\n&lt;li&gt;Challenge assumptions and work to find simple solutions to complex problems&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;BASIC QUALIFICATIONS:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor\u2019s degree in electrical engineering, computer engineering, physics, or another STEM discipline&lt;/li&gt;\n&lt;li&gt;1+ years of experience design/analysis of circuits, electronic products, or hardware (internships/co-ops and club projects can apply)&lt;/li&gt;\n&lt;li&gt;Graduating in the class of 2026 or 2027&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;PREFERRED SKILLS AND EXPERIENCE:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Experience designing and implementing mixed-signal circuit boards using processors, FPGAs, Ethernet, multi-GHz Serdes, DRAM interfaces (DDR4), I2C, SPI, operational amplifiers, analog to digital and digital to analog converters, and power supply components&lt;/li&gt;\n&lt;li&gt;Experience with test equipment and measurement techniques to verify and validate product requirements (oscilloscope, multimeter, electronic load, spectrum analyzer, network analyzer, vector signal generator, source measurement unit, etc.)&lt;/li&gt;\n&lt;li&gt;Experience in environmental testing such as HALT/HASS, thermal, humidity, shock &amp;amp; vibration&lt;/li&gt;\n&lt;li&gt;Demonstrated understanding of electrical schematics and electronics manufacturing to analyze and improve test coverage&lt;/li&gt;\n&lt;li&gt;Demonstrated understanding of computers and programming languages (Python, C/C++)&lt;/li&gt;\n&lt;li&gt;Exposure to some variety of production machinery, industrial sensors, and equipment (motion systems, dispense systems, temperature controllers, laser distance sensors, etc.)&lt;/li&gt;\n&lt;li&gt;Excellent communication skills both written and verbal&lt;/li&gt;\n&lt;li&gt;Ability to work effectively in a dynamic environment with changing needs and requirements&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;ADDITIONAL REQUIREMENTS:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Must be willing to work extended hours and weekends as needed.&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;ITAR REQUIREMENTS:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. \u00a7 1157, or (iv) Asylee under 8 U.S.C. \u00a7 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR &lt;a href=&quot;https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;amp;sys_id=24d528fddbfc930044f9ff621f961987&quot;&gt;here&lt;/a&gt;. &amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.&lt;/p&gt;\n&lt;p&gt;Applicants wishing to view a copy of SpaceX\u2019s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&amp;nbsp;&lt;a href=&quot;mailto:EEOCompliance@spacex.com&quot;&gt;EEOCompliance@spacex.com&lt;/a&gt;&lt;em&gt;.&amp;nbsp;&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;",
+   "departments": [
+    {
+     "id": 4134663002,
+     "name": "Mesh Optical",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4057604002,
+     "name": "Bastrop, TX",
+     "location": "Bastrop, TX, United States",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://boards.greenhouse.io/spacex/jobs/8593075002?gh_jid=8593075002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "internal_job_id": 6432196002,
+   "location": {
+    "name": "Bastrop, TX"
+   },
+   "metadata": [
+    {
+     "id": 4010460002,
+     "name": "Employment Type",
+     "value": "Regular",
+     "value_type": "single_select"
+    },
+    {
+     "id": 4026103002,
+     "name": "Discipline",
+     "value": "Engineering - Aerospace & Mechanical",
+     "value_type": "single_select"
+    },
+    {
+     "id": 28070425002,
+     "name": "Program",
+     "value": [
+      "Starlink"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8593075002,
+   "updated_at": "2026-09-29T17:52:51-04:00",
+   "requisition_id": "6432196002",
+   "title": "Senior Manufacturing Engineer, Injection Molding (Starlink)",
+   "company_name": "SpaceX",
+   "first_published": "2026-06-16T16:42:47-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&amp;nbsp;enabling human life on Mars.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;SENIOR MANUFACTURING ENGINEER, INJECTION MOLDING (STARLINK)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;At SpaceX we\u2019re leveraging our experience in building rockets and spacecraft to deploy Starlink, the world\u2019s most advanced broadband internet system. Starlink is the world\u2019s largest satellite constellation and is providing fast, reliable internet to millions of users worldwide. We design, build, test, and operate all parts of the system \u2013 thousands of satellites, consumer receivers that allow users to connect within minutes of unboxing, and the software that brings it all together. We\u2019ve only begun to scratch the surface of Starlink\u2019s potential global impact and are looking for best-in-class engineers to help maximize Starlink\u2019s utility for communities and businesses around the world.&lt;/p&gt;\n&lt;p&gt;As a Manufacturing Engineer at SpaceX you will have the opportunity to utilize your knowledge, experience and creativity to develop novel solutions at the cutting edge of technology. We are looking for a talented engineer to sustain our current plastic injection molding production lines and help ramp our new lines to full scale production for millions of devices that will sit in our customers\u2019 homes.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;RESPONSIBILITIES: &lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Responsible for development of plastic injection molding manufacturing processes for Starlink hardware&lt;/li&gt;\n&lt;li&gt;Responsible for the development of the injection molding process through parameter optimization, DOE experiments, and trials that will lead to a robust process&lt;/li&gt;\n&lt;li&gt;Responsible for implementing plug-and-play processes to production that are capable of high volume throughput (1M+ per year)&lt;/li&gt;\n&lt;li&gt;Take direct ownership of the physical production layout, optimizing for material flow from material receiving through processes on the line&lt;/li&gt;\n&lt;li&gt;Identify and implement safety improvement projects&lt;/li&gt;\n&lt;li&gt;Manage strategy for production line tooling, inventory, training, and build process and ensure all are updated according to the latest design configuration&lt;/li&gt;\n&lt;li&gt;Drive design for test (DFT) best practices and design for manufacturing (DFM) with design engineers and test engineers&lt;/li&gt;\n&lt;li&gt;Identify automation opportunities and establish requirements as well as evaluating return on investment for each&lt;/li&gt;\n&lt;li&gt;Work with in-house resources or vendors as necessary to develop these solutions and implement on production line&lt;/li&gt;\n&lt;li&gt;Support production line with technical issues that cannot be addressed immediately on the line&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;BASIC QUALIFICATIONS:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Bachelor&#39;s degree in an engineering discipline or physics&lt;/li&gt;\n&lt;li&gt;5+ years of experience in a manufacturing environment via professional work experience, project/research-based student experience, or a combination of both&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;PREFERRED SKILLS AND EXPERIENCE:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Advanced degree in an engineering discipline&lt;/li&gt;\n&lt;li&gt;Direct experience with plastic injection molding&lt;/li&gt;\n&lt;li&gt;Ability to design tooling for high volume manufacturing&lt;/li&gt;\n&lt;li&gt;Ability to develop and maintain high performing suppliers and contract manufacturers&lt;/li&gt;\n&lt;li&gt;Experience working in a highly adaptive and iterative environment&lt;/li&gt;\n&lt;li&gt;Experience implementing automation into production processes&lt;/li&gt;\n&lt;li&gt;Experience transitioning products from design to manufacturing and scaling to high volume as part of a cross-functional team&lt;/li&gt;\n&lt;li&gt;Experience with design of experiments, gauge repeatability and reproducibility, and process qualifications&lt;/li&gt;\n&lt;li&gt;Experience defining production data requirements and statistical process control&lt;/li&gt;\n&lt;li&gt;Experience with NX and Teamcenter&lt;/li&gt;\n&lt;li&gt;Experience working with and defining requirements for ERP, MRP, and MES systems&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;ADDITIONAL REQUIREMENTS:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Must be willing and able to work extended hours and/or weekends with minimal notification as needed&amp;nbsp;&lt;/li&gt;\n&lt;li&gt;Able to travel for business trips up to 10% on an ongoing basis&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;ITAR REQUIREMENTS:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. \u00a7 1157, or (iv) Asylee under 8 U.S.C. \u00a7 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR &lt;a href=&quot;https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;amp;sys_id=24d528fddbfc930044f9ff621f961987&quot;&gt;here&lt;/a&gt;. &amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.&lt;/p&gt;\n&lt;p&gt;Applicants wishing to view a copy of SpaceX\u2019s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&amp;nbsp;&lt;a href=&quot;mailto:EEOCompliance@spacex.com&quot;&gt;EEOCompliance@spacex.com&lt;/a&gt;&lt;em&gt;.&amp;nbsp;&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;",
+   "departments": [
+    {
+     "id": 4112323002,
+     "name": "Starlink Prod Bastrop - V4/Ent. Assembly Eng.",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4057604002,
+     "name": "Bastrop, TX",
+     "location": "Bastrop, TX, United States",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://boards.greenhouse.io/spacex/jobs/8621770002?gh_jid=8621770002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "internal_job_id": 6443176002,
+   "location": {
+    "name": "Flexible - Any SpaceX Site"
+   },
+   "metadata": [
+    {
+     "id": 4010460002,
+     "name": "Employment Type",
+     "value": "Intern",
+     "value_type": "single_select"
+    },
+    {
+     "id": 4026103002,
+     "name": "Discipline",
+     "value": "College and University - Internships and Co-Ops",
+     "value_type": "single_select"
+    },
+    {
+     "id": 28070425002,
+     "name": "Program",
+     "value": [
+      "Corporate",
+      "Dragon",
+      "Falcon",
+      "Starlink",
+      "Starshield",
+      "Starship"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8621770002,
+   "updated_at": "2026-09-29T17:52:51-04:00",
+   "requisition_id": "6443176002",
+   "title": "Spring 2027 Business Operations Internship/Co-op",
+   "company_name": "SpaceX",
+   "first_published": "2026-08-03T13:40:16-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&amp;nbsp;enabling human life on Mars.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;SPRING 2027 BUSINESS OPERATIONS INTERNSHIP/CO-OP&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;SpaceX seeks extraordinary students to join us for Spring 2027 business operations roles. As an intern, you will work closely with your mentor and other employees who will help you apply your knowledge and grow your skills on projects that have a significant impact. You\u2019ll also get to have some fun and network with other interns and employees through optional social and professional events. If you\u2019ve demonstrated a commitment to academic success and motivation to apply your knowledge outside of the classroom, you are a great candidate!&lt;/p&gt;\n&lt;p&gt;Internships are available with a variety of teams across the company in Brownsville, TX; Cape Canaveral, FL; Hawthorne (Los Angeles), CA; McGregor (Waco), TX; and Redmond (Seattle), WA.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;BASIC QUALIFICATIONS:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Must be enrolled in a bachelor\u2019s degree or graduate degree program&lt;/li&gt;\n&lt;li&gt;3+ months experience in corporate and business functions (data analysis, finance, human resources, IT, government affairs, legal, and supply chain management is applicable)&lt;/li&gt;\n&lt;li&gt;Applicant for this intern position must be a (i) U.S. citizen or national, (ii) U.S. lawful permanent resident (e.g., green card holder), (iii) Refugee under 8 U.S.C. \u00a7 1157, or (iv) Asylee under 8 U.S.C. \u00a7 1158.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;PREFERRED SKILLS AND EXPERIENCE:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;GPA of 3.5 or above&lt;/li&gt;\n&lt;li&gt;Strong interpersonal skills (examples: leading a student organization or working successfully in teams)&lt;/li&gt;\n&lt;li&gt;Strong analytical and problem-solving skills with attention to detail&lt;/li&gt;\n&lt;li&gt;Ability to work cross-functionally with different groups and teams&lt;/li&gt;\n&lt;li&gt;Ability to work effectively in a dynamic environment with changing needs and requirements&lt;/li&gt;\n&lt;li&gt;Ability to work independently and in a team, take initiative, and communicate effectively&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;ADDITIONAL REQUIREMENTS:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Able to work full time, onsite for a minimum of 12 consecutive weeks beginning in January or March 2027&lt;/li&gt;\n&lt;li&gt;Able to provide own transportation for positions at Brownsville, Cape Canaveral, and McGregor locations&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;COMPENSATION AND BENEFITS:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Pay range:&lt;/p&gt;\n&lt;p&gt;Business Operations Intern/Freshman/Sophomore: $24.50/hour&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;br&gt;Business Operations Intern/Junior/Senior: $25.00/hour&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;br&gt;Business Operations Intern/Completed Bachelor&#39;s: $25.50/hour&amp;nbsp;&amp;nbsp;&amp;nbsp; &lt;br&gt;Business Operations Intern/Completed Master&#39;s: $26.00/hour&lt;/p&gt;\n&lt;p&gt;Your salary will be determined by academic level. Pay is just one part of your total rewards package at SpaceX. You may also be eligible for a stipend to subsidize relocation costs, as well as access to our comprehensive medical coverage and a 401(k) retirement plan. Students joining SpaceX through our internship program will receive the opportunity to attend presentations from company leaders, social and networking events, as well as professional and personal development trainings. Interns are also eligible for paid company holidays. SpaceX offers 10 or more paid holidays per year.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;TEAM DESCRIPTIONS:&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;FINANCE: The finance organization owns all aspects of accounting and finance for SpaceX\u2019s operations. You will be a key contributor in automating processes, managing projects, and tracking the performance of our manufacturing and supply chain teams.&lt;/p&gt;\n&lt;p&gt;HUMAN RESOURCES: Supports a diverse employee population with crucial services for the full-employee life-cycle. HR interns could support internal and external customer service, employee onboarding, HRIS administration, implementing local and company-wide programs.&lt;/p&gt;\n&lt;p&gt;LEGAL: Supports SpaceX\u2019s mission in many legal areas, including corporate finance and structure, international trade compliance, intellectual property protection, and government contracts. Legal interns will support legal research and analysis, reporting on specific legal risks and mitigation approaches, and contract preparation and negotiations.&amp;nbsp;&lt;/p&gt;\n&lt;p&gt;PURCHASING: The SpaceX purchasing team is responsible for ensuring lowest product cost and risk through supplier management, strategic negotiations; spend analysis and continuous process improvement. An intern joining this team would expect to gain first-hand experience analyzing supplier and spend data, communicating with suppliers, purchasing direct and/or indirect goods or services, and support of various projects like creating and implementing new processes.&lt;/p&gt;\n&lt;p&gt;SPACEPORT OPERATIONS: Supports the various functions necessary to ongoing operations within our own Spaceport community. Spaceport Operations Interns are hospitality-focused problem solvers supporting various operations including food and beverage, housing/accommodations, transportation, facilities and on-site amenities. This is an exciting opportunity for students in majors such as hospitality management or business administration, management to apply their knowledge to a real-world challenge and gain hands-on experience in a fast-paced hospitality environment.&lt;/p&gt;\n&lt;p&gt;STARLINK BUSINESS OPERATIONS: Develops and is responsible for the acquisition and success of Starlink customers, serving as the main interface between Starlink customers and SpaceX. Interns in this group will drive initiatives to grow the customer base, create processes to better the customer experience, and improve efficiencies to ensure Starlink is meeting its customer demand. There are roles in product management, business analytics, and operations management.&lt;/p&gt;\n&lt;p&gt;SUPPLY CHAIN BUSINESS OPERATIONS: Improves and develops the business processes that enable SpaceX to design, build, launch and reuse the most advanced rockets in the world. Interns in this group will help innovate and improve efficiencies to ensure that the Supply Chain team is continuously evolving to meet its internal customer demands and to achieve SpaceX\u2019s overall mission of sending humans to Mars.&lt;/p&gt;\n&lt;p&gt;&amp;nbsp;&lt;/p&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;ITAR REQUIREMENTS:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. \u00a7 1157, or (iv) Asylee under 8 U.S.C. \u00a7 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR &lt;a href=&quot;https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;amp;sys_id=24d528fddbfc930044f9ff621f961987&quot;&gt;here&lt;/a&gt;. &amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.&lt;/p&gt;\n&lt;p&gt;Applicants wishing to view a copy of SpaceX\u2019s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&amp;nbsp;&lt;a href=&quot;mailto:EEOCompliance@spacex.com&quot;&gt;EEOCompliance@spacex.com&lt;/a&gt;&lt;em&gt;.&amp;nbsp;&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;",
+   "departments": [
+    {
+     "id": 4013000002,
+     "name": "Internships",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4000991002,
+     "name": "Cape Canaveral, FL",
+     "location": "Cape Canaveral, FL, United States",
+     "child_ids": [],
+     "parent_id": null
+    },
+    {
+     "id": 4000990002,
+     "name": "Hawthorne, CA",
+     "location": "Hawthorne, CA, United States",
+     "child_ids": [],
+     "parent_id": null
+    },
+    {
+     "id": 4000993002,
+     "name": "McGregor, TX",
+     "location": "McGregor, TX, United States",
+     "child_ids": [],
+     "parent_id": null
+    },
+    {
+     "id": 4001177002,
+     "name": "Redmond, WA",
+     "location": "Redmond, WA, United States",
+     "child_ids": [],
+     "parent_id": null
+    },
+    {
+     "id": 4001111002,
+     "name": "Starbase, TX",
+     "location": "Brownsville, TX, United States",
+     "child_ids": [],
+     "parent_id": null
+    },
+    {
+     "id": 4000994002,
+     "name": "Washington, DC",
+     "location": "Washington, DC, United States",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://boards.greenhouse.io/spacex/jobs/8729121002?gh_jid=8729121002",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "internal_job_id": 6489933002,
+   "location": {
+    "name": "Starbase, TX"
+   },
+   "metadata": [
+    {
+     "id": 4010460002,
+     "name": "Employment Type",
+     "value": "Regular",
+     "value_type": "single_select"
+    },
+    {
+     "id": 4026103002,
+     "name": "Discipline",
+     "value": "Engineering - Software & Analytics",
+     "value_type": "single_select"
+    },
+    {
+     "id": 28070425002,
+     "name": "Program",
+     "value": [
+      "Starship"
+     ],
+     "value_type": "multi_select"
+    }
+   ],
+   "id": 8729121002,
+   "updated_at": "2026-09-29T17:52:51-04:00",
+   "requisition_id": "6489933002",
+   "title": "New Graduate Engineer, Software (Starship)",
+   "company_name": "SpaceX",
+   "first_published": "2026-08-19T00:48:14-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&amp;nbsp;enabling human life on Mars.&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;strong&gt;NEW GRADUATE ENGINEER, SOFTWARE (STARSHIP)&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span data-contrast=&quot;auto&quot;&gt;Our SpaceX team is working on the toughest and most audacious projects on our planet: making humanity multiplanetary.&amp;nbsp;&lt;/span&gt;SpaceX&#39;s Starship spacecraft and Super Heavy rocket (collectively referred to as Starship) represent a fully reusable transportation system designed to carry both crew and cargo to Earth orbit, the Moon, Mars and beyond. Starship will be the world&#39;s most powerful launch vehicle ever developed, with the ability to carry in excess of 100 metric tons to Earth orbit.&lt;/p&gt;\n&lt;p&gt;As a Software Engineer on the Starship Software team, you will design, develop, and test software that is used to both control and simulate SpaceX flight systems. You will engage with other SpaceX software and hardware engineers to implement and debug software at all layers of our stack \u2013 application, operating system, networking, firmware, simulation \u2013 to achieve the mission. &lt;span data-contrast=&quot;auto&quot;&gt;Our development timelines are quick and you will need to rigorously explore solutions for previously unsolved or unknown problems. Every day, we push the limits of what is possible through innovation, determination, and teamwork to drive the mission to success.&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;Aerospace experience is not required to be successful here - rather we look for smart, motivated, collaborative engineers who love solving problems and want to make an impact on a super inspiring mission.&lt;/p&gt;\n&lt;p&gt;&lt;strong&gt;RESPONSIBILITIES:&amp;nbsp;&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;span class=&quot;NormalTextRun SCXW260335264 BCX0&quot;&gt;Expect a &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW260335264 BCX0&quot;&gt;dynamic role doing what &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW260335264 BCX0&quot;&gt;you\u2019re&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW260335264 BCX0&quot;&gt; best at. Our team is building high-performance flight hardware. Whatever your skill set, &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW260335264 BCX0&quot;&gt;you\u2019ll&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW260335264 BCX0&quot;&gt; be aligned to the part of the program &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW260335264 BCX0&quot;&gt;you\u2019re&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW260335264 BCX0&quot;&gt; most effectively able to contribute to.&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span class=&quot;TextRun SCXW69761994 BCX0&quot; lang=&quot;EN-US&quot; data-contrast=&quot;auto&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW69761994 BCX0&quot;&gt;Develop &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW69761994 BCX0&quot;&gt;highly reliable&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW69761994 BCX0&quot;&gt; autonomous software systems and the simulations &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW69761994 BCX0&quot;&gt;required&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW69761994 BCX0&quot;&gt; to &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW69761994 BCX0&quot;&gt;validate&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW69761994 BCX0&quot;&gt; them.&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP SCXW69761994 BCX0&quot; data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;Own all aspects of software development, including design, testing, and integration to the mission.&lt;/li&gt;\n&lt;li&gt;Work with counterpart engineering teams to develop and maintain launch and vehicle software.&lt;/li&gt;\n&lt;li&gt;&lt;span class=&quot;TextRun SCXW162812425 BCX0&quot; lang=&quot;EN-US&quot; data-contrast=&quot;auto&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW162812425 BCX0&quot;&gt;Get a front row seat to &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW162812425 BCX0&quot;&gt;witness&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW162812425 BCX0&quot;&gt; an impossible idea manifest in real life. The next few years will be incredibly dynamic as we transition from the challenge of building hardware to &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW162812425 BCX0&quot;&gt;actually flying&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW162812425 BCX0&quot;&gt; reusable rockets to orbit and deploying complex satellites to orbit.&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;BASIC QUALIFICATIONS:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;span class=&quot;TextRun SCXW16842559 BCX0&quot; lang=&quot;EN-US&quot; data-contrast=&quot;auto&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW16842559 BCX0&quot;&gt;Bachelor&#39;s degree in &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW16842559 BCX0&quot;&gt;computer science, software engineering, computer engineering, electrical &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW16842559 BCX0&quot;&gt;engineering&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW16842559 BCX0&quot;&gt; or other engineering discipline.&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span class=&quot;EOP SCXW268153343 BCX0&quot; data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;Graduating with a bachelor&#39;s degree, master&#39;s degree, or PhD in 2027.&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;PREFERRED SKILLS AND EXPERIENCE:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Proven skills and knowledge of C++, Rust, or other systems programming language.&lt;/li&gt;\n&lt;li&gt;Experience building or working with real-time embedded systems or distributed computing systems.&lt;/li&gt;\n&lt;li&gt;Strong focus and interest in designing, architecting, and implementing excellent, bug-free software.&lt;/li&gt;\n&lt;li&gt;Strong critical thinking and first-principles problem-solving skills.&lt;/li&gt;\n&lt;li&gt;Excellent written and verbal communication skills.&lt;/li&gt;\n&lt;li&gt;Able to work effectively in a dynamic environment while assuming high levels of responsibility and demonstrating accountability for software outcomes.&lt;/li&gt;\n&lt;li&gt;&lt;span class=&quot;TextRun SCXW60411269 BCX0&quot; lang=&quot;EN-US&quot; data-contrast=&quot;auto&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW60411269 BCX0&quot;&gt;Experience working at a nimble engineering organization or in a highly technical position that required a scrappy, entrepreneurial manner to &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW60411269 BCX0&quot;&gt;accomplish&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW60411269 BCX0&quot;&gt; tasks with tight time or budget constraints.&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span class=&quot;EOP SCXW60411269 BCX0&quot; data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&lt;span class=&quot;TextRun SCXW103812173 BCX0&quot; lang=&quot;EN-US&quot; data-contrast=&quot;auto&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW103812173 BCX0&quot;&gt;Excelled in ultra-competitive environments. &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW103812173 BCX0&quot;&gt;You\u2019ve&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW103812173 BCX0&quot;&gt; nailed a podium finish in engineering, math, or science competitions, achieved scores in the top percentile of scholastic or standardized tests, or &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW103812173 BCX0&quot;&gt;demonstrated&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW103812173 BCX0&quot;&gt; other incredible feats of intellectual achievement.&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP SCXW103812173 BCX0&quot; data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span class=&quot;EOP SCXW60411269 BCX0&quot; data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&lt;span class=&quot;TextRun SCXW188335752 BCX0&quot; lang=&quot;EN-US&quot; data-contrast=&quot;auto&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW188335752 BCX0&quot;&gt;Succeeded in multiple endeavors at once. &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW188335752 BCX0&quot;&gt;Maybe you&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW188335752 BCX0&quot;&gt; worked through college, were a student athlete, or &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW188335752 BCX0&quot;&gt;demonstrated&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW188335752 BCX0&quot;&gt; strong work or academic performance in multiple fields.&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP SCXW188335752 BCX0&quot; data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span class=&quot;EOP SCXW60411269 BCX0&quot; data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&lt;span class=&quot;TextRun SCXW23901471 BCX0&quot; lang=&quot;EN-US&quot; data-contrast=&quot;auto&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW23901471 BCX0&quot;&gt;Demonstrated rapid growth. &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW23901471 BCX0&quot;&gt;You\u2019ve&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW23901471 BCX0&quot;&gt; held successive positions of increasing responsibility within an organization, were able to get yourself up to speed at a heroic &lt;/span&gt;&lt;span class=&quot;NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW23901471 BCX0&quot;&gt;pace, and&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW23901471 BCX0&quot;&gt; accomplished something meaningfully difficult early in your career.&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP SCXW23901471 BCX0&quot; data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/li&gt;\n&lt;li&gt;&lt;span class=&quot;EOP SCXW60411269 BCX0&quot; data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&lt;span class=&quot;TextRun SCXW153930128 BCX0&quot; lang=&quot;EN-US&quot; data-contrast=&quot;auto&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW153930128 BCX0&quot;&gt;Success in academics at a rigorous and highly regarded university: &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW153930128 BCX0&quot;&gt;minimum&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW153930128 BCX0&quot;&gt; GPA 3.5/4.0 or higher, standardized test scores minimum 95th percentile, &lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW153930128 BCX0&quot;&gt;merit-based&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW153930128 BCX0&quot;&gt; scholarship recipient.&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP SCXW153930128 BCX0&quot; data-ccp-props=&quot;{&amp;quot;201341983&amp;quot;:0,&amp;quot;335559740&amp;quot;:240}&quot;&gt;&amp;nbsp;&lt;/span&gt;&amp;nbsp;&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;ADDITIONAL REQUIREMENTS:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;Must be willing to work extended hours and weekends as needed.&lt;/li&gt;\n&lt;/ul&gt;&lt;div class=&quot;content-conclusion&quot;&gt;&lt;p&gt;&lt;strong&gt;ITAR REQUIREMENTS:&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li&gt;To conform to U.S. Government export regulations, applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident (aka green card holder), (iii) Refugee under 8 U.S.C. \u00a7 1157, or (iv) Asylee under 8 U.S.C. \u00a7 1158, or be eligible to obtain the required authorizations from the U.S. Department of State. Learn more about the ITAR &lt;a href=&quot;https://www.pmddtc.state.gov/?id=ddtc_kb_article_page&amp;amp;sys_id=24d528fddbfc930044f9ff621f961987&quot;&gt;here&lt;/a&gt;. &amp;nbsp;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;SpaceX is an Equal Opportunity Employer; employment with SpaceX is governed on the basis of merit, competence and qualifications and will not be influenced in any manner by race, color, religion, gender, national origin/ethnicity, veteran status, disability status, age, sexual orientation, gender identity, marital status, mental or physical disability or any other legally protected status.&lt;/p&gt;\n&lt;p&gt;Applicants wishing to view a copy of SpaceX\u2019s Affirmative Action Plan for veterans and individuals with disabilities, or applicants requiring reasonable accommodation to the application/interview process should reach out to&amp;nbsp;&lt;a href=&quot;mailto:EEOCompliance@spacex.com&quot;&gt;EEOCompliance@spacex.com&lt;/a&gt;&lt;em&gt;.&amp;nbsp;&lt;/em&gt;&lt;/p&gt;&lt;/div&gt;",
+   "departments": [
+    {
+     "id": 4093748002,
+     "name": "Starship Software Engineering",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4001111002,
+     "name": "Starbase, TX",
+     "location": "Brownsville, TX, United States",
+     "child_ids": [],
+     "parent_id": null
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  }
+ ],
+ "meta": {
+  "total": 4
+ }
+}

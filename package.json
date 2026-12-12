@@ -1,0 +1,53 @@
+{
+  "name": "job-pipeline",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "pipeline": "tsx src/cli.ts",
+    "app": "tsx src/server/main.ts",
+    "app:dev": "vite --config web/vite.config.ts",
+    "app:build": "vite build --config web/vite.config.ts",
+    "pull-state": "tsx src/cli.ts pull-state",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p web"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.135.0",
+    "@hono/node-server": "^2.1.6",
+    "@huggingface/transformers": "^4.3.1",
+    "better-sqlite3": "^13.0.3",
+    "dotenv": "^18.0.8",
+    "hono": "^4.13.16",
+    "html-entities": "^2.6.0",
+    "nodemailer": "^10.1.2",
+    "onnxruntime-node": "1.30.0",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@codemirror/language": "6.13.1",
+    "@codemirror/legacy-modes": "6.5.5",
+    "@codemirror/state": "6.7.6",
+    "@codemirror/view": "6.43.15",
+    "@tanstack/react-query": "^5.105.3",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.20.5",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.2.1",
+    "codemirror": "6.0.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5",
+    "vitest": "^5.0.5"
+  },
+  "packageManager": "pnpm@12.14.0"
+}

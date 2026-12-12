@@ -1,0 +1,45 @@
+# Starter watchlist for environmental science, climate, and energy. Each board answered with open postings on
+# 2026-12-11; companies change job boards, so run
+# `pnpm run pipeline check-watchlist` after copying, and add your own.
+# Sizes are approximate. Every key is explained in config.example/watchlist.yaml.
+#
+# Many employers in this field post on Workday, university, or government
+# sites, which the pipeline can't poll. Add those roles one at a time with
+# `pnpm run pipeline add --file <pasted posting>`.
+companies:
+  - name: Planet
+    ats: greenhouse
+    token: planetlabs
+    tracks: [geospatial_data]
+    size: growth
+    notes: "Earth-imaging satellites"
+  - name: Redwood Materials
+    ats: greenhouse
+    token: redwoodmaterials
+    tracks: [climate_energy]
+    size: growth
+    notes: "Battery recycling and materials"
+  - name: Watershed
+    ats: ashby
+    token: watershed
+    tracks: [climate_energy, geospatial_data]
+    size: startup
+    notes: "Carbon accounting software"
+  - name: Quaise Energy
+    ats: greenhouse
+    token: quaise
+    tracks: [climate_energy]
+    size: startup
+    notes: "Deep geothermal"
+  - name: Charm Industrial
+    ats: lever
+    token: charmindustrial
+    tracks: [climate_energy, environmental_science]
+    size: startup
+    notes: "Carbon removal"
+  - name: Voltus
+    ats: lever
+    token: voltus
+    tracks: [climate_energy]
+    size: startup
+    notes: "Grid demand response"

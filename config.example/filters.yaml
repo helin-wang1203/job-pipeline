@@ -1,0 +1,356 @@
+# Hard filters, applied before any LLM call.
+#
+# Pattern syntax (used throughout this file and tracks.yaml):
+#   plain text  -> case-insensitive phrase match that will not match inside a
+#                  longer word ("lead" does not match "leading").
+#   /regex/     -> case-insensitive JavaScript regex, used as written.
+
+# A posting must match at least one of these to be kept. Sources that are
+# already curated for new grads (SimplifyJobs) skip this check.
+include:
+  title:
+    - new grad
+    - new graduate
+    - university grad
+    - recent graduate
+    - early career
+    - entry level
+    - entry-level
+    - "2027"
+    - engineer i
+    - engineer 1
+    - associate
+    - junior
+    - 0-2 years
+    - 0–2 years
+  # "associate" and "engineer i" are title-only: in descriptions they mostly
+  # match "associate's degree" and "engineer in ...".
+  description:
+    - new grad
+    - new graduate
+    - university grad
+    - recent graduate
+    - early career
+    - entry level
+    - entry-level
+    - "2027"
+    - junior
+    - 0-2 years
+    - 0–2 years
+  # Watchlist companies of these sizes skip the early-career check: startups
+  # rarely write "new grad", so an unlevelled "Software Engineer" counts.
+  # Seniority titles and 3+ years requirements still exclude.
+  not_required_for_sizes: [startup]
+  # Companies that skip the check too, from any source, without a Startup badge.
+  # For larger companies whose titles carry no level ("FPGA Design Engineer")
+  # or use their own ladder ("Advanced ..."). Matched like exclude.companies.
+  not_required_for_companies:
+    - quantinuum
+    - ionq
+    - psiquantum
+
+exclude:
+  # Companies never shown, from any source (watchlist or SimplifyJobs).
+  # Matched against the company name with the usual pattern rules, so
+  # "general dynamics" also covers "General Dynamics Mission Systems".
+  # The list ships empty. The entries below are one person's list (they did
+  # not want defense or military employers), left as an example: uncomment
+  # what you want, or write your own.
+  companies: []
+    # Defense primes and contractors whose main business is defense/military.
+    # - anduril
+    # - palantir
+    # - rtx
+    # - raytheon
+    # - lockheed martin
+    # - northrop grumman
+    # - general dynamics
+    # - l3harris
+    # - bae systems
+    # - huntington ingalls
+    # - leidos
+    # - saic
+    # - science applications international
+    # - caci
+    # - booz allen
+    # - peraton
+    # - mantech
+    # - v2x
+    # - amentum
+    # - shield ai
+    # - skydio
+    # - aerovironment
+    # - kratos
+    # - elbit
+    # - rheinmetall
+    # - mbda
+    # - saab
+    # - sierra nevada
+    # - general atomics
+    # - mercury systems
+    # - bluehalo
+    # - epirus
+    # - saronic
+    # - castelion
+    # - true anomaly
+    # - scout ai
+    # - chaos industries
+    # - govcio
+    # - johns hopkins applied physics
+    # - the aerospace corporation
+    # - "/^(?:the charles stark )?draper(?: laboratory)?$/" # not Draper Associates etc.
+    # Any company whose name says it.
+    # - /\bdefen[cs]e\b/
+    # - /\bmilitary\b/
+    # - /\bmunitions?\b/
+    # - /\bmissiles?\b/
+    # Dual-use: large civilian business plus significant defense work.
+    # Not excluded by default; uncomment to exclude.
+    # - boeing
+    # - honeywell
+    # - thales
+    # - leonardo
+    # - textron
+    # - curtiss-wright
+    # - kbr
+    # - mitre
+    # - spacex            # Starshield = military satellites
+    # - iceye             # SAR satellites; large defense/intelligence customer base
+    # - sandia            # national labs with nuclear-weapons missions
+    # - los alamos
+    # - lawrence livermore
+  title:
+    - senior
+    - sr.
+    - sr
+    - /(?<!technical\s)\bstaff\b/ # not "Member of Technical Staff", a common junior-friendly title
+    - principal
+    - lead
+    - manager
+    - director
+    - head of
+    - /\b(?:ii|iii|iv)\b/ # "Software Engineer II" usually means 2+ years; "Engineer I" is kept
+    # A leading "Advanced" is a mid/senior level at Quantinuum ("Advanced Optical
+    # Engineer"). Only at the start, so field names like "Graduate Advanced
+    # Control Engineer" are kept.
+    - /^advanced\b/
+  # Drop when the description asks for at least `min_years` of experience.
+  # The first capture group must be the number of years. Matches:
+  #   "3+ years ..."  |  "5-7 years of relevant experience"  |  "8 years in / leading / working ..."
+  #   "3-6 yrs" (the abbreviation is only ever used for experience)
+  # Numbers above `max_years` are ignored ("for over 60 years, we have ...").
+  experience:
+    min_years: 3
+    max_years: 20
+    pattern: "/(\\d{1,2})\\s*(?:\\+\\s*(?:years?|yrs?)\\b|(?:(?:-|–|to)\\s*\\d{1,2}\\s*)?yrs?\\b|(?:(?:-|–|to)\\s*\\d{1,2}\\s*\\+?\\s*)?years?'?\\s+(?:or more\\s+)?(?:of\\s+)?(?:[\\w/&,-]+\\s+){0,5}?experience|(?:(?:-|–|to)\\s*\\d{1,2}\\s*)?years?\\s+(?:or more\\s+)?(?:in|working|leading|across|designing|building|developing|focused)\\b)/"
+
+# US-only. A posting is excluded when none of its locations reads as US and at
+# least one names somewhere else. Each location is checked against `us` first,
+# so "Paris, TX", "New London, CT" and "REMOTE (US/Canada)" count as US.
+# Locations that say nothing either way ("Remote", "Onsite", none listed) keep
+# the posting; open the link to check those.
+location:
+  # Two-letter codes after a comma ("Austin, TX"), matched case-sensitively so
+  # "Remote, in Germany" doesn't read as Indiana.
+  us_state_codes: [AL, AK, AZ, AR, CA, CO, CT, DE, DC, FL, GA, HI, ID, IL, IN, IA, KS, KY, LA, ME, MD, MA, MI, MN, MS, MO, MT, NE, NV, NH, NJ, NM, NY, NC, ND, OH, OK, OR, PA, RI, SC, SD, TN, TX, UT, VT, VA, WA, WV, WI, WY, PR]
+  us:
+    - united states
+    - usa
+    - us
+    - u.s.
+    - u.s.a.
+    - americas
+    - north america
+    - amer
+    # Open to anyone, so open to the US.
+    - worldwide
+    - global
+    - anywhere
+    # City shorthands that appear without a state.
+    - nyc
+    - new york
+    - sf
+    - south sf
+    - san francisco
+    - bay area
+    - la
+    - los angeles
+    - san jose
+    - seattle
+    - boston
+    - chicago
+    - austin
+    - washington dc
+    - washington d.c.
+    # State names.
+    - alabama
+    - alaska
+    - arizona
+    - arkansas
+    - california
+    - colorado
+    - connecticut
+    - delaware
+    - florida
+    - georgia
+    - hawaii
+    - idaho
+    - illinois
+    - indiana
+    - iowa
+    - kansas
+    - kentucky
+    - louisiana
+    - maine
+    - maryland
+    - massachusetts
+    - michigan
+    - minnesota
+    - mississippi
+    - missouri
+    - montana
+    - nebraska
+    - nevada
+    - new hampshire
+    - new jersey
+    - new mexico
+    - north carolina
+    - north dakota
+    - ohio
+    - oklahoma
+    - oregon
+    - pennsylvania
+    - rhode island
+    - south carolina
+    - south dakota
+    - tennessee
+    - texas
+    - utah
+    - vermont
+    - virginia
+    - washington
+    - west virginia
+    - wisconsin
+    - wyoming
+    - puerto rico
+  non_us:
+    # Countries and regions.
+    - uk
+    - united kingdom
+    - england
+    - scotland
+    - wales
+    - northern ireland
+    - ireland
+    - canada
+    - mexico
+    - latam
+    - europe
+    - eu
+    - emea
+    - apac
+    - india
+    - germany
+    - france
+    - netherlands
+    - belgium
+    - luxembourg
+    - switzerland
+    - austria
+    - italy
+    - spain
+    - portugal
+    - poland
+    - romania
+    - czech republic
+    - czechia
+    - hungary
+    - greece
+    - sweden
+    - norway
+    - denmark
+    - finland
+    - estonia
+    - israel
+    - uae
+    - singapore
+    - australia
+    - new zealand
+    - japan
+    - china
+    - hong kong
+    - taiwan
+    - korea
+    - vietnam
+    - philippines
+    - brazil
+    - argentina
+    - chile
+    - colombia
+    # Canadian provinces.
+    - ontario
+    - quebec
+    - québec
+    - british columbia
+    - alberta
+    # Cities that appear without a country.
+    - london
+    - toronto
+    - vancouver
+    - montreal
+    - berlin
+    - munich
+    - paris
+    - aubervilliers
+    - amsterdam
+    - stockholm
+    - dublin
+    - zurich
+    - tel aviv
+    - bengaluru
+    - bangalore
+    - mumbai
+    - new delhi
+    - hyderabad
+    - sydney
+    - tokyo
+
+# Matches here move a posting to the separate `internship` status. Whether
+# those are shown, alone or beside full-time roles, is `seeking` in profile.yaml.
+internship:
+  title:
+    - intern
+    - internship
+    - co-op
+    - coop
+    - summer 2026
+    # A bare season tag like "(Summer 2027)" marks a fixed-term program (e.g.
+    # Astranis's 12-week "Associate" roles). "(Summer 2027 start)" does not match.
+    - /\((?:summer|winter|spring|fall) 20\d\d\)/
+
+# Flags never exclude; they show as badges in the digest.
+flags:
+  phd:
+    - /ph\.?\s?d\.?\s+(?:\w+\s+){0,3}(?:is\s+)?(?:required|preferred)/
+    - /(?:requires?|required|preferred)[^.\n]{0,60}\bph\.?\s?d\b/
+    - doctorate required
+  citizenship:
+    - us citizenship
+    - u.s. citizenship
+    - us citizen
+    - u.s. citizen
+    - united states citizenship
+  clearance:
+    - security clearance
+    - secret clearance
+    - top secret
+    - ts/sci
+    - active clearance
+    - clearance required
+    - /\bdod\s+(?:secret|clearance)/
+
+max_age_days: 45
+# Sources exempt from the age cutoff. Company ATS boards (greenhouse, lever,
+# ashby) only list open roles but report the *original* creation date, so
+# long-running new-grad postings look old. Add them here to keep those roles.
+max_age_exempt_sources: []

@@ -1,0 +1,6 @@
+# Text files are LF everywhere, so tests that compare file text and the
+# hashes of generated .tex files come out the same on Windows.
+* text=auto eol=lf
+*.pdf binary
+*.onnx binary
+*.sqlite binary

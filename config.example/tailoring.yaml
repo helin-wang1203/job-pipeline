@@ -1,0 +1,165 @@
+# Phase 3 tailoring. The model comes from models.yaml (`tailoring`) and is
+# priced in scoring.yaml; tailoring calls count toward the same monthly budget.
+#
+# `pnpm run pipeline tailor <id or apply link>` asks the model to pick and
+# rephrase bullets from profile/experience_bank.yaml for one posting, checks
+# every bullet against the bank entry it cites, and writes the packet to
+# out/<posting-id>/. Section order and headings per track live in
+# profile/templates/tracks.yaml.
+
+# Calls per packet. When a check fails, the next call is told what failed.
+max_attempts: 2
+
+# Longest posting description sent to the model, in characters.
+max_description_chars: 12000
+
+# Includes the model's thinking, which counts toward the cap. medium is Opus
+# 5.5's default effort, set here explicitly.
+max_output_tokens: 16000
+effort: medium
+
+# LaTeX engine for the resume and cover letter PDFs. pdflatex is part of
+# TinyTeX and MacTeX; set to null to write the .tex files without compiling.
+latex_engine: pdflatex
+
+# Answered in out/<id>/screening_answers.md. Questions whose answers aren't in
+# the experience bank (work authorization, salary, start date, demographics)
+# are left for you.
+screening_questions:
+  - Why are you interested in this role?
+  - Describe a project or experience most relevant to this role.
+  - Tell us about a technical problem you solved and how you approached it.
+
+# The verification step fails a bullet that names one of these, or any
+# tool-like word (camelCase, ALL-CAPS, or containing . + #), unless the bank
+# entry it cites names it too. Matching ignores case. Extend freely: a term
+# here only ever makes the check stricter.
+technology_terms:
+  # languages
+  - C
+  - C#
+  - Go
+  - Rust
+  - Kotlin
+  - Swift
+  - Scala
+  - Ruby
+  - PHP
+  - Julia
+  - Haskell
+  - Perl
+  - R
+  - Verilog
+  - SystemVerilog
+  - Assembly
+  - Bash
+  # software and data
+  - React
+  - Angular
+  - Vue
+  - Django
+  - Flask
+  - FastAPI
+  - Spring
+  - Rails
+  - Kubernetes
+  - Docker
+  - Terraform
+  - Kafka
+  - Spark
+  - Hadoop
+  - Airflow
+  - Snowflake
+  - BigQuery
+  - Redis
+  - MongoDB
+  - MySQL
+  - Postgres
+  - GraphQL
+  - Firebase
+  - Azure
+  - Tableau
+  - Excel
+  - PyTorch
+  - TensorFlow
+  - Keras
+  - scikit-learn
+  - XGBoost
+  - LightGBM
+  - Jupyter
+  - Linux
+  - Unix
+  - Git
+  - Jenkins
+  - CircleCI
+  # hardware
+  - Altium
+  - KiCad
+  - Eagle
+  - SPICE
+  - Simulink
+  - Quartus
+  - ModelSim
+  - Xilinx
+  - Arduino
+  - Raspberry Pi
+  - STM32
+  - ARM
+  - RISC-V
+  - microcontroller
+  - PCB
+  - oscilloscope
+  # quantum and physics
+  - Cirq
+  - PennyLane
+  - Q#
+  - QuTiP
+  - CUDA
+  - COMSOL
+  - ANSYS
+  # methods (keeps NDA work from gaining a method it doesn't state)
+  - regression
+  - random forest
+  - gradient boosting
+  - neural network
+  - deep learning
+  - clustering
+  - A/B test
+  - time-series
+  - Bayesian
+
+# Words that look tool-like but aren't tools, so the camelCase/ALL-CAPS rule
+# leaves them alone.
+not_technology:
+  - I
+  - US
+  - USA
+  - U.S.
+  - B.A.
+  - B.S.
+  - B.E.
+  - M.S.
+  - M.Eng.
+  - Ph.D.
+  - PhD
+  - GPA
+  - TA
+  - e.g.
+  - i.e.
+  - a.m.
+  - p.m.
+
+# Abbreviations the check accepts when the cited bank text has the full form
+# (hyphens and spaces match each other). Without an entry, "ML" in a cover
+# letter fails even when the cited bank item says "machine learning".
+abbreviations:
+  ML: machine learning
+  AI: artificial intelligence
+  CI: continuous integration
+  SDR: software-defined radio
+  QEC: quantum error correction
+
+# Fails generation anywhere in the packet. Each is a case-insensitive regex.
+# Use it for things that must never appear, such as a title you don't hold:
+#   - "co-?founder"
+banned_patterns: []

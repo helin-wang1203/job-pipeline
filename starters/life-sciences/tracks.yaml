@@ -1,0 +1,73 @@
+# Starter tracks for life sciences (biology, biochemistry, biophysics). `pnpm run pipeline init --starter life-sciences`
+# copies this to config/tracks.yaml; then make it yours. The keywords are a
+# starting point, not a complete list: watch what the digest misses and add to
+# them. Every key is explained in config.example/tracks.yaml, and the pattern
+# syntax in config.example/filters.yaml.
+tracks:
+  wet_lab:
+    label: "Lab research"
+    covers: "bench research in biology, biochemistry, and biophysics: assays, molecular and cell biology, protein work"
+    title_keywords:
+      - research associate
+      - research assistant
+      - research technician
+      - lab technician
+      - laboratory technician
+      - associate scientist
+      - scientist i
+      - biochemist
+      - biologist
+      - molecular biology
+      - cell biology
+      - protein
+      - assay
+      - biophysics
+      - microbiology
+      - immunology
+      - chemist
+      - analytical chemistry
+  computational_bio:
+    label: "Computational biology"
+    covers: "bioinformatics, computational biology, biostatistics, and data analysis for biology"
+    simplify_categories: [AI/ML/Data, "Data Science, AI & Machine Learning"]
+    title_keywords:
+      - bioinformatics
+      - bioinformatician
+      - computational biology
+      - computational biologist
+      - biostatistics
+      - biostatistician
+      - genomics
+      - data scientist
+      - data analyst
+      - machine learning
+      - research engineer
+      - scientific software
+  process_quality:
+    label: "Process & quality"
+    covers: "bioprocess development, manufacturing, quality control, and lab automation"
+    title_keywords:
+      - process development
+      - bioprocess
+      - manufacturing associate
+      - quality control
+      - qc analyst
+      - quality assurance
+      - automation engineer
+      - lab automation
+      - process engineer
+      - validation
+
+# A posting is crossover (bridges tracks; listed first) when its title hits
+# both tracks of a pair, or any keyword appears in its title or description.
+crossover_track_pairs:
+  - [wet_lab, computational_bio]
+crossover_keywords:
+  - computational biology
+  - high-throughput screening
+  - lab automation
+  - protein design
+# Roles that bridge tracks, as examples for the scoring model.
+crossover_examples:
+  - a wet-lab role that also analyzes its own sequencing data
+  - automation of a high-throughput screening lab

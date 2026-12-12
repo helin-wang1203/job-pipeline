@@ -1,0 +1,690 @@
+:root {
+  /* One cream palette, whatever the system's dark mode says. */
+  color-scheme: light;
+  --bg: #faf4e3;
+  --fg: #1f1b14;
+  --muted: #6b6253;
+  --ok: #2e7d32;
+  --bad: #b3261e;
+  --line: #e4d9bd;
+  --hover: #f2e9d0;
+  --badge: #efe4c6;
+  --accent: #1559a8;
+  --warn: #8a5a00;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+}
+
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.error {
+  color: var(--bad);
+  white-space: pre-wrap;
+}
+
+.files {
+  list-style: none;
+  padding: 0;
+}
+
+.files li {
+  padding: 8px 0;
+}
+
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.dot.ok {
+  background: var(--ok);
+}
+
+.dot.bad {
+  background: var(--bad);
+}
+
+a {
+  color: var(--accent);
+}
+
+.small {
+  font-size: 0.85em;
+}
+
+.top {
+  display: flex;
+  align-items: baseline;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.top h1 {
+  margin: 0 0 8px;
+  font-size: 1.4em;
+}
+
+.top nav {
+  display: flex;
+  gap: 16px;
+}
+
+.top nav a {
+  text-decoration: none;
+}
+
+.top nav a[aria-current="page"] {
+  color: var(--fg);
+  font-weight: 600;
+}
+
+.summary p {
+  margin: 4px 0;
+}
+
+.notice {
+  color: var(--warn);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin: 12px 0;
+}
+
+.controls input[type="search"] {
+  flex: 1 1 240px;
+  max-width: 360px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table.rankings {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92em;
+}
+
+.rankings th,
+.rankings td {
+  text-align: left;
+  vertical-align: top;
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.rankings th {
+  white-space: nowrap;
+}
+
+.rankings td {
+  overflow-wrap: break-word;
+}
+
+.rankings .num {
+  white-space: nowrap;
+}
+
+.rankings .fit {
+  font-weight: 600;
+  width: 4.5em;
+}
+
+.rankings tr.row {
+  cursor: pointer;
+}
+
+.rankings tr.row:hover,
+.rankings tr.row.open {
+  background: var(--hover);
+}
+
+.rankings tr.closed td {
+  color: var(--muted);
+}
+
+button.sort,
+button.link {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+}
+
+button.sort {
+  font-weight: 600;
+}
+
+.stale {
+  color: var(--warn);
+  font-weight: normal;
+}
+
+.rankings td.track {
+  white-space: nowrap;
+}
+
+.rankings td.location {
+  max-width: 200px;
+}
+
+.badges {
+  min-width: 96px;
+}
+
+.badge {
+  display: inline-block;
+  margin: 0 4px 4px 0;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--badge);
+  font-size: 0.85em;
+}
+
+.badge.status {
+  color: var(--accent);
+}
+
+.badge.closed {
+  color: var(--bad);
+}
+
+.detail {
+  padding: 4px 4px 12px;
+}
+
+.detail .pitch {
+  font-style: italic;
+}
+
+.detail .notes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.detail .notes h4 {
+  margin: 0;
+}
+
+.detail .notes ul {
+  margin: 4px 0;
+  padding-left: 18px;
+}
+
+.description {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 360px;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  padding: 8px 12px;
+  line-height: 1.45;
+}
+
+.running {
+  color: var(--warn);
+  font-size: 0.9em;
+}
+
+.add form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 720px;
+}
+
+.add .tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.add .field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.add textarea {
+  font-family: ui-monospace, monospace;
+  font-size: 0.9em;
+}
+
+.add button[type="submit"] {
+  align-self: flex-start;
+  padding: 6px 16px;
+}
+
+.job {
+  margin-top: 24px;
+  border-top: 1px solid var(--line);
+  max-width: 720px;
+}
+
+.job h3 {
+  overflow-wrap: anywhere;
+}
+
+pre.log {
+  max-height: 280px;
+  overflow: auto;
+  font-size: 0.85em;
+  border: 1px solid var(--line);
+  padding: 8px;
+}
+
+.status-select select {
+  font-size: 0.9em;
+  max-width: 120px;
+  margin-bottom: 4px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  align-items: start;
+}
+
+.board .column h3 {
+  font-size: 1em;
+  margin: 8px 0;
+  text-transform: capitalize;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow-wrap: break-word;
+}
+
+.card.closed {
+  opacity: 0.7;
+}
+
+.health h2 {
+  font-size: 1.1em;
+  margin-top: 24px;
+}
+
+table.runs {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9em;
+}
+
+.runs th,
+.runs td {
+  text-align: left;
+  vertical-align: top;
+  padding: 4px 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.banner .notice code {
+  overflow-wrap: anywhere;
+}
+
+.strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  margin: 8px 0 16px;
+}
+
+.strip .cell {
+  width: 14px;
+  height: 14px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--bg);
+  cursor: pointer;
+}
+
+.strip .cell.apply {
+  background: var(--ok);
+}
+
+.strip .cell.maybe {
+  background: var(--warn);
+}
+
+.strip .cell.no {
+  background: var(--bad);
+}
+
+.strip .cell.skip {
+  background: var(--muted);
+}
+
+.strip .cell.invalid {
+  border-color: var(--bad);
+  border-style: dashed;
+}
+
+.strip .cell.current {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.label-card {
+  max-width: 820px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 16px;
+}
+
+.label-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.entry h3 {
+  margin: 4px 0 8px;
+}
+
+.entry .description {
+  max-height: 45vh;
+  overflow-y: auto;
+}
+
+.label-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 8px;
+}
+
+.label-buttons button {
+  padding: 6px 14px;
+}
+
+.label-buttons button.chosen {
+  outline: 2px solid var(--accent);
+  font-weight: 600;
+}
+
+kbd {
+  font-family: ui-monospace, monospace;
+  font-size: 0.8em;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 0 4px;
+  color: var(--muted);
+}
+
+.bank-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+
+.entry-card {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 8px 12px;
+  margin: 8px 0;
+}
+
+.entry-card summary {
+  cursor: pointer;
+}
+
+.entry-tools {
+  display: flex;
+  gap: 6px;
+  margin: 8px 0;
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 8px 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.field input,
+.field textarea,
+.bullet textarea {
+  font: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.tracks {
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tracks label {
+  display: block;
+}
+
+.bullets h4 {
+  margin: 16px 0 4px;
+}
+
+.bullet {
+  border-top: 1px solid var(--line);
+  padding: 8px 0;
+}
+
+.bullet-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.bullet-lists {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 8px 16px;
+  margin-top: 6px;
+}
+
+.add-entry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0 16px;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+/* Bullet and list boxes grow with their text where the browser supports it. */
+.bullet textarea,
+.field textarea {
+  field-sizing: content;
+  min-height: 2.6em;
+}
+
+.tailor-panel {
+  margin: 8px 0 16px;
+}
+
+.packet-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .packet-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.packet-preview {
+  position: sticky;
+  top: 56px;
+}
+
+.packet-preview iframe {
+  width: 100%;
+  height: 80vh;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.packet .tabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.packet .tabs button[aria-pressed="true"] {
+  font-weight: 600;
+  outline: 2px solid var(--accent);
+}
+
+.packet .bullet textarea {
+  min-height: 3em;
+}
+
+.packet .locked {
+  margin: 4px 0;
+  padding: 6px 8px;
+  background: var(--badge);
+  border-radius: 4px;
+}
+
+.picks {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  margin: 8px 0;
+}
+
+.picks label {
+  display: block;
+}
+
+.issues {
+  margin: 4px 0;
+  padding-left: 18px;
+}
+
+.issues .warn {
+  color: var(--warn);
+}
+
+/* A source menu lists whole bullets; let it shrink instead of pushing its buttons out of the card. */
+.packet .bullet-head {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.packet .bullet-head select {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.packet .bullet-head > span:last-child {
+  white-space: nowrap;
+}
+
+.packet .bullet-head > span:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.packet-form select {
+  max-width: 100%;
+}
+
+.packet .tabs.mode {
+  margin: 12px 0;
+}
+
+/* The editor sits a shade lighter than the page, with the page's tones for its gutter. */
+.code-editor .cm-editor {
+  border: 1px solid var(--line);
+  font-size: 13px;
+  background: #fffcf3;
+}
+
+.code-editor .cm-gutters {
+  background: var(--hover);
+  border-right: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.code-editor .cm-activeLine,
+.code-editor .cm-activeLineGutter {
+  background: #f7efd9;
+}
+
+.code-editor .cm-editor.cm-focused {
+  outline: 2px solid var(--accent);
+}
+
+.code-editor .cm-editor {
+  height: 75vh;
+}
+
+.empty {
+  padding: 16px;
+  border: 1px dashed var(--line);
+  border-radius: 6px;
+}
+
+.bank-fields {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}

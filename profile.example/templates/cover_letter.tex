@@ -1,0 +1,35 @@
+% Cover letter layout, with the same header as resume.tex. `pnpm run pipeline
+% tailor` fills the {{...}} slots with LaTeX-escaped text; out/<id>/cover_letter.md
+% is the same draft as plain text, for editing.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{textcomp}
+\usepackage{mathptmx}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{10pt}
+
+\begin{document}
+
+\begin{center}
+{\fontsize{24}{28}\selectfont\textbf{ {{name}} }}\par
+\vspace{4pt}
+{\small {{contact}} }\par
+\end{center}
+
+{{date}}
+
+{{recipient}}
+
+Dear Hiring Team,
+
+{{body}}
+
+Sincerely,\\
+{{name}}
+
+\end{document}

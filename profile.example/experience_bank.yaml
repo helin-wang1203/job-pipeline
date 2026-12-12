@@ -1,0 +1,132 @@
+# FICTIONAL SAMPLE. Sam Sample, Example State University, and everything below
+# are made up, to show how a filled-in bank looks and to give the tests
+# something to run against. Nothing here describes a real person.
+#
+# Your own bank is profile/experience_bank.yaml. Write it yourself, from what
+# you actually did: every line of a tailored resume must trace back to it, and
+# the pipeline never adds to it.
+#
+# Ids are permanent once a packet cites them. Entry ids start with edu-, exp-,
+# proj-, or pub-; a bullet's id is its entry's id plus -b and a number, and a
+# deleted bullet's number is never reused.
+contact: {} # your contact details come from CONTACT_* in .env, never from this file
+
+education:
+  - id: edu-esu
+    school: Example State University
+    degree: B.S. in Electrical and Computer Engineering, Minor in Physics
+    dates: Expected May 2027
+    location: Springfield, ST
+    gpa: "3.70"
+    honors:
+      - Dean's List
+    coursework:
+      - Digital Logic Design
+      - Signals and Systems
+      - Embedded Systems
+      - Data Structures and Algorithms
+      - Introduction to Quantum Mechanics
+      - Probability and Statistics
+
+experience:
+  - id: exp-campus-it
+    org: Example State University IT Services
+    role: Student Software Developer
+    dates: Sep 2025 – Present
+    location: Springfield, ST
+    tracks: [software_data]
+    bullets:
+      - id: exp-campus-it-b1
+        text: Built a room-booking web app for student clubs, with a React front end and a Node.js REST API.
+        skills: [React, TypeScript, Node.js, REST]
+      - id: exp-campus-it-b2
+        text: Wrote SQL reports that summarize help-desk tickets by category for the weekly staff meeting.
+        skills: [SQL, PostgreSQL]
+      - id: exp-campus-it-b3
+        text: Added unit tests and a GitHub Actions workflow that runs them on every pull request.
+        skills: [Jest, GitHub Actions]
+
+  - id: exp-circuits-ta
+    org: Example State University
+    role: Teaching Assistant, Circuits Laboratory
+    dates: Jan 2025 – May 2025
+    location: Springfield, ST
+    tracks: [hardware]
+    bullets:
+      - id: exp-circuits-ta-b1
+        text: Helped 24 students per section build and debug op-amp and filter circuits with oscilloscopes and function generators.
+        skills: [oscilloscope, analog circuits]
+        metrics: [24 students per section]
+
+  # An entry under a non-disclosure agreement: its bullets are used exactly as
+  # written, and nothing more is ever said about the work.
+  - id: exp-retail-data
+    org: Example Retail Co
+    role: Data Analysis Intern
+    dates: Jun 2025 – Aug 2025
+    tracks: [software_data]
+    nda: true
+    bullets:
+      - id: exp-retail-data-b1
+        text: Analyzed sales data in Python to support the merchandising team's weekly planning.
+        skills: [Python, pandas]
+
+projects:
+  - id: proj-weather-station
+    name: Solar-Powered Weather Station (Senior Capstone)
+    dates: Sep 2026 – Present
+    tracks: [hardware]
+    bullets:
+      - id: proj-weather-station-b1
+        text: Designed a two-layer PCB in KiCad for a solar-powered weather station built around an STM32 microcontroller.
+        skills: [KiCad, STM32, PCB design]
+      - id: proj-weather-station-b2
+        text: Wrote firmware in C that samples temperature and humidity sensors over I2C and sends readings by LoRa radio every 10 minutes.
+        skills: [C, I2C, LoRa]
+        metrics: [every 10 minutes]
+
+  - id: proj-fpga-uart
+    name: UART on an FPGA
+    dates: Spring 2026
+    tracks: [hardware]
+    bullets:
+      - id: proj-fpga-uart-b1
+        text: Implemented a UART transmitter and receiver in Verilog on a Basys 3 FPGA board and verified them with a simulation testbench.
+        skills: [Verilog, FPGA, Vivado]
+
+  - id: proj-qubit-sim
+    name: Quantum Circuit Simulator
+    dates: Fall 2025
+    tracks: [quantum_research, software_data]
+    bullets:
+      - id: proj-qubit-sim-b1
+        text: Wrote a state-vector simulator in Python with NumPy for quantum circuits of up to 12 qubits.
+        skills: [Python, NumPy, quantum computing]
+        metrics: [12 qubits]
+      - id: proj-qubit-sim-b2
+        text: Simulated Grover's search and compared the measured success rates with the theoretical values.
+        skills: [quantum algorithms]
+
+  - id: proj-trail-app
+    name: Trail Conditions App
+    dates: Summer 2024
+    tracks: [software_data]
+    bullets:
+      - id: proj-trail-app-b1
+        text: Built a React Native app that lets hikers report and view trail conditions on a map.
+        skills: [React Native, TypeScript]
+
+# Group names are yours to choose; their resume labels are `skill_groups` in
+# profile/templates/tracks.yaml.
+skills:
+  languages: [Python, C, TypeScript, Verilog, SQL]
+  tools: [Git, KiCad, Vivado, NumPy, pandas, React, Node.js]
+  hardware: [STM32, FPGA, oscilloscope, soldering]
+  math_physics: [linear algebra, probability, quantum mechanics]
+
+# Optional. Each is listed on the resume exactly as written, on tracks whose
+# template has a `publications` section.
+publications:
+  - id: pub-weather-poster
+    text: Sample, S. (2026). A solar-powered weather station for campus microclimate data. Poster, Example State University Undergraduate Research Symposium.
+    tracks: [hardware]

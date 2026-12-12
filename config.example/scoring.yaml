@@ -1,0 +1,61 @@
+# Phase 2 scoring. Model names live in models.yaml.
+#
+# Each run: embed new postings and rank them by similarity to the experience
+# bank, fetch missing descriptions for the top ones, then ask the scoring
+# model to score the top `top_n`. Scores are cached per posting + bank hash,
+# so an unchanged pair is never scored twice.
+
+# Postings sent to the LLM per run (crossover-flagged postings go first).
+top_n: 30
+
+# Longest posting description sent to the LLM, in characters.
+max_description_chars: 6000
+
+# Current models think before answering, and thinking counts toward the
+# output cap, so the cap leaves room for it. Scoring is a simple rating task,
+# so low effort keeps thinking (and cost) small.
+max_output_tokens: 4000
+effort: low
+
+# Postings from aggregators (SimplifyJobs) often arrive without a description.
+# When the apply link is a Greenhouse, Lever, or Ashby job, fetch the
+# description from that ATS's public API, only for postings about to be scored.
+enrich:
+  enabled: true
+  # Also look up every included posting with a Greenhouse, Lever, or Ashby
+  # link (not just the top N), so pay is known regardless of rank and the
+  # learned ranker can use it. Public APIs, 1 request/second, no LLM calls;
+  # the first run works through the backlog (~240 postings, ~4 minutes).
+  # Off by default: it makes one request per ATS-linked posting on each run.
+  pay_lookup: false
+  pay_lookup_max_per_run: 300
+
+budget:
+  # Hard monthly cap (UTC calendar month). When reached, LLM scoring stops
+  # until next month and the digest falls back to the similarity ranking.
+  monthly_usd: 5
+  # USD per million tokens, from https://platform.claude.com/docs/en/about-claude/pricing
+  # (checked 2026-10-20). Scoring refuses to call a model missing from this list.
+  prices:
+    claude-haiku-5-5: { input: 0.10, cache_write: 0.125, cache_read: 0.01, output: 0.50 }
+    claude-sonnet-5-5: { input: 2, cache_write: 2.50, cache_read: 0.10, output: 10 }
+    claude-opus-5-5: { input: 4, cache_write: 5, cache_read: 0.20, output: 20 }
+
+embedding:
+  # Model download cache; restored between GitHub Actions runs.
+  cache_dir: .cache/models
+
+# Learned ranker (ranker/README.md). When enabled, a model trained on your
+# labels picks which postings reach the LLM, instead of raw similarity.
+# Leave it off until a trained model beats the similarity baseline in
+# ranker/train.py's evaluation. Any problem loading it falls back to similarity.
+ranker:
+  enabled: false
+  model_dir: ranker/model
+  labels_dir: profile/labels
+  # The daily run writes a new label batch once every existing batch is fully
+  # labeled (skip counts), and the workflow commits it to main. The digest
+  # says when one is ready. Turn it on once you use the ranker.
+  auto_batch:
+    enabled: false
+    size: 30

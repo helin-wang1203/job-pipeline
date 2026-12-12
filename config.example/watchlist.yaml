@@ -1,0 +1,302 @@
+# Companies polled directly through their public ATS job-board APIs.
+# Every entry below was verified to return postings on 2026-10-18.
+# Run `pnpm run pipeline check-watchlist` after editing.
+#
+# ats:    greenhouse | lever | ashby
+# token:  board token (Greenhouse), company slug (Lever), or org name (Ashby)
+# region: eu for Lever boards hosted on jobs.eu.lever.co (optional)
+# tracks: hints used to break ties when classifying a posting's track
+# size:   startup | growth | large  (approximate headcount; adjust as you see fit)
+#           startup = roughly under 500 people; skips the "new grad" keyword
+#                     check (see filters.yaml include.not_required_for_sizes)
+#                     and gets a Startup badge in the digest
+#           growth  = larger, late-stage private or recently public
+#           large   = established / big public company
+companies:
+  # --- Startups ---------------------------------------------------------
+  # Quantum
+  - name: Rigetti Computing
+    ats: lever
+    token: rigetti
+    tracks: [quantum_research, hardware]
+    size: startup
+  - name: Atom Computing
+    ats: lever
+    token: atomcomputing
+    tracks: [quantum_research, hardware]
+    size: startup
+  - name: Riverlane
+    ats: greenhouse
+    token: riverlane
+    tracks: [quantum_research, software_data]
+    size: startup
+    notes: Quantum error correction (UK + US)
+  - name: Oratomic
+    ats: ashby
+    token: oratomic
+    tracks: [quantum_research, hardware]
+    size: startup
+    notes: Neutral-atom quantum computing (Pasadena); added 2026-10-29
+  - name: Maybell Quantum
+    ats: greenhouse
+    token: maybellquantum
+    tracks: [hardware, quantum_research]
+    size: startup
+    notes: Dilution refrigerators / cryogenics (Denver); added 2026-10-29
+  - name: Logiqal
+    ats: ashby
+    token: logiqal
+    tracks: [quantum_research, hardware]
+    size: startup
+    notes: Quantum computing (Princeton); FPGA + control-systems roles; added 2026-10-29
+  - name: Qrypt
+    ats: lever
+    token: qrypt
+    tracks: [software_data, quantum_research]
+    size: startup
+    notes: Quantum-secure encryption (Austin, Germantown MD); added 2026-10-29
+  - name: Superlinear
+    ats: ashby
+    token: superlinear
+    tracks: [quantum_research]
+    size: startup
+    notes: Quantum computing (Palo Alto); added 2026-10-29
+  - name: Alice & Bob
+    ats: lever
+    token: alice-bob
+    tracks: [quantum_research, hardware]
+    size: startup
+    notes: Cat-qubit quantum computing; mostly Paris, US office in Boston; added 2026-10-29
+  - name: QuEra Computing
+    ats: greenhouse
+    token: queracomputinginc
+    tracks: [quantum_research, hardware]
+    size: startup
+    notes: Neutral-atom quantum computing (Boston, Albuquerque); added 2026-10-29
+  # Hardware / chips / space
+  - name: Northwood Space
+    ats: ashby
+    token: northwoodspace
+    tracks: [hardware, software_data]
+    size: startup
+    notes: Phased-array ground stations; RF/antenna work
+  - name: Astranis
+    ats: greenhouse
+    token: astranis
+    tracks: [hardware]
+    size: startup
+    notes: Small GEO broadband satellites; RF/antenna roles
+  - name: Etched
+    ats: ashby
+    token: etched
+    tracks: [hardware, software_data]
+    size: startup
+    notes: Transformer ASICs
+  - name: Lumafield
+    ats: lever
+    token: lumafield
+    tracks: [hardware, software_data]
+    size: startup
+    notes: Industrial CT scanners
+  # Software / dev tools / data
+  - name: Supabase
+    ats: ashby
+    token: supabase
+    tracks: [software_data]
+    size: startup
+  - name: Replit
+    ats: ashby
+    token: replit
+    tracks: [software_data]
+    size: startup
+  - name: Modal
+    ats: ashby
+    token: modal
+    tracks: [software_data]
+    size: startup
+  - name: PostHog
+    ats: ashby
+    token: posthog
+    tracks: [software_data]
+    size: startup
+  - name: Render
+    ats: ashby
+    token: render
+    tracks: [software_data]
+    size: startup
+  - name: Railway
+    ats: ashby
+    token: railway
+    tracks: [software_data]
+    size: startup
+  - name: Warp
+    ats: ashby
+    token: warp
+    tracks: [software_data]
+    size: startup
+  - name: Tailscale
+    ats: greenhouse
+    token: tailscale
+    tracks: [software_data]
+    size: startup
+  - name: Hex
+    ats: ashby
+    token: hex
+    tracks: [software_data]
+    size: startup
+  - name: MotherDuck
+    ats: ashby
+    token: motherduck
+    tracks: [software_data]
+    size: startup
+  - name: Temporal
+    ats: ashby
+    token: temporal
+    tracks: [software_data]
+    size: startup
+  - name: Prefect
+    ats: ashby
+    token: prefect
+    tracks: [software_data]
+    size: startup
+  - name: Anyscale
+    ats: ashby
+    token: anyscale
+    tracks: [software_data]
+    size: startup
+  - name: Cursor
+    ats: ashby
+    token: cursor
+    tracks: [software_data]
+    size: startup
+  - name: Watershed
+    ats: ashby
+    token: watershed
+    tracks: [software_data]
+    size: startup
+
+  # --- Growth-stage -----------------------------------------------------
+  - name: Quantinuum
+    ats: lever
+    token: quantinuum
+    region: eu
+    tracks: [quantum_research, hardware]
+    size: growth
+    notes: Trapped-ion quantum computing (mostly Broomfield, CO); board is on jobs.eu.lever.co; added 2026-10-29
+  - name: PsiQuantum
+    ats: greenhouse
+    token: psiquantum
+    tracks: [quantum_research, hardware]
+    size: growth
+  - name: IonQ
+    ats: greenhouse
+    token: ionq
+    tracks: [quantum_research, hardware]
+    size: growth
+  - name: Lightmatter
+    ats: greenhouse
+    token: lightmatter
+    tracks: [hardware, quantum_research]
+    size: growth
+    notes: Silicon photonics
+  - name: Tenstorrent
+    ats: greenhouse
+    token: tenstorrent
+    tracks: [hardware, software_data]
+    size: growth
+  - name: Cerebras
+    ats: ashby
+    token: cerebras
+    tracks: [hardware, software_data]
+    size: growth
+  - name: Formlabs
+    ats: greenhouse
+    token: formlabs
+    tracks: [hardware]
+    size: growth
+  - name: Redwood Materials
+    ats: greenhouse
+    token: redwoodmaterials
+    tracks: [hardware]
+    size: growth
+  - name: Form Energy
+    ats: ashby
+    token: formenergy
+    tracks: [hardware]
+    size: growth
+  - name: Ramp
+    ats: ashby
+    token: ramp
+    tracks: [software_data]
+    size: growth
+  - name: Vercel
+    ats: greenhouse
+    token: vercel
+    tracks: [software_data]
+    size: growth
+  - name: Sentry
+    ats: ashby
+    token: sentry
+    tracks: [software_data]
+    size: growth
+  - name: Plaid
+    ats: ashby
+    token: plaid
+    tracks: [software_data]
+    size: growth
+  - name: Mercury
+    ats: greenhouse
+    token: mercury
+    tracks: [software_data]
+    size: growth
+    notes: The fintech (not Mercury Systems)
+  - name: Perplexity
+    ats: ashby
+    token: perplexity
+    tracks: [software_data]
+    size: growth
+
+  # --- Large ------------------------------------------------------------
+  - name: SpaceX
+    ats: greenhouse
+    token: spacex
+    tracks: [hardware, software_data]
+    size: large
+  - name: Waymo
+    ats: greenhouse
+    token: waymo
+    tracks: [software_data, hardware]
+    size: large
+  - name: Databricks
+    ats: greenhouse
+    token: databricks
+    tracks: [software_data]
+    size: large
+  - name: Jump Trading
+    ats: greenhouse
+    token: jumptrading
+    tracks: [quantum_research, software_data]
+    size: large
+  - name: Zoox
+    ats: lever
+    token: zoox
+    tracks: [hardware, software_data]
+    size: large
+  - name: OpenAI
+    ats: ashby
+    token: openai
+    tracks: [software_data]
+    size: large
+
+# Verified boards not enabled (few relevant roles on 2026-10-18); add if wanted:
+#   ashby: benchling, cohere, elevenlabs, harvey, clerk, pinecone, runway, weaviate
+#   greenhouse: cockroachlabs, fivetran, oura, samsara
+# Quantum boards verified 2026-10-29 but not enabled (mostly non-US or senior):
+#   ashby: sandboxaq (US, but mostly senior/staff; has some government work)
+#   greenhouse: terraquantum (mostly Germany)
+#   lever: q-ctrl (mostly Sydney; US roles are
+#     quantum sensing / government)
+# On other ATSs (no source yet): Infleqtion (Workable: coldquanta),
+#   D-Wave (Rippling: d-wave-quantum).
+# No ATS board found in careers-page HTML: Quantum Machines, Quantum
+#   Computing Inc., Xanadu, Classiq, Qunnect, Vector Atomic.

@@ -1,0 +1,70 @@
+{
+  "_comment": "Built from the Gmail API reference (users.messages.get, format=full), not a live response. Replace with a trimmed real one once Gmail credentials are set up.",
+  "id": "18f0000000000001",
+  "threadId": "18f0000000000001",
+  "labelIds": [
+    "Label_1"
+  ],
+  "snippet": "Software Engineer, New Grad at Example Robotics",
+  "internalDate": "1793232000000",
+  "payload": {
+    "partId": "",
+    "mimeType": "multipart/alternative",
+    "filename": "",
+    "headers": [
+      {
+        "name": "From",
+        "value": "Example Job Alerts <jobalerts-noreply@e.example.com>"
+      },
+      {
+        "name": "To",
+        "value": "owner@example.com"
+      },
+      {
+        "name": "Subject",
+        "value": "New jobs for Software Engineer"
+      },
+      {
+        "name": "Date",
+        "value": "Thu, 29 Oct 2026 12:00:00 +0000"
+      }
+    ],
+    "body": {
+      "size": 0
+    },
+    "parts": [
+      {
+        "partId": "0",
+        "mimeType": "text/plain",
+        "filename": "",
+        "headers": [
+          {
+            "name": "Content-Type",
+            "value": "text/plain; charset=UTF-8"
+          }
+        ],
+        "body": {
+          "size": 60,
+          "data": "U29mdHdhcmUgRW5naW5lZXIsIE5ldyBHcmFkCkV4YW1wbGUgUm9ib3RpY3MgwrcgQm9zdG9uLCBNQQpodHRwczovL2pvYnMuZXhhbXBsZS5jb20vdmlldy8xP3V0bV9zb3VyY2U9YWxlcnQK"
+        }
+      },
+      {
+        "partId": "1",
+        "mimeType": "text/html",
+        "filename": "",
+        "headers": [
+          {
+            "name": "Content-Type",
+            "value": "text/html; charset=UTF-8"
+          }
+        ],
+        "body": {
+          "size": 120,
+          "data": "PGh0bWw-PGJvZHk-PGEgaHJlZj0iaHR0cHM6Ly9qb2JzLmV4YW1wbGUuY29tL3ZpZXcvMT91dG1fc291cmNlPWFsZXJ0Ij5Tb2Z0d2FyZSBFbmdpbmVlciwgTmV3IEdyYWQ8L2E-PHA-RXhhbXBsZSBSb2JvdGljcyDCtyBCb3N0b24sIE1BIOKAlCBjYWbDqTwvcD48L2JvZHk-PC9odG1sPg"
+        }
+      }
+    ]
+  },
+  "sizeEstimate": 4096,
+  "historyId": "1"
+}

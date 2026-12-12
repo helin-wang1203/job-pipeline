@@ -1,0 +1,62 @@
+# Resume structure per track, used by `pnpm run pipeline tailor`. The layout
+# (fonts, margins, heading style) is in resume.tex and cover_letter.tex.
+#
+# Sections: education, experience, projects, skills, honors, publications.
+# Leave one out to drop it for that track. `publications` lists the bank's
+# publications for the track exactly as written (heading: PUBLICATIONS AND
+# PRESENTATIONS unless set under `headings`). Education, entry headers (role, org, dates), GPA,
+# and honors always come straight from the bank; the model only picks which
+# experience, projects, bullets, coursework, and skills appear, and rephrases
+# bullets.
+
+headings:
+  education: EDUCATION
+  experience: EXPERIENCES
+  projects: PROJECTS
+  skills: TECHNICAL SKILLS
+  honors: HONORS AND AWARDS
+
+# Labels for the groups under `skills:` in the bank.
+skill_groups:
+  languages: Languages
+  tools: Tools
+  hardware: Hardware
+  math_physics: Math & Physics
+
+# max_bullets and max_bullet_words aim for one page at 11pt (a 28-word bullet
+# runs a little under two lines). NDA bullets are used as written, so they're
+# exempt from the word limit. They're a guide: tailor compiles the resume, and
+# if it runs past one page, the model is asked to cut it on its next attempt.
+# Coursework (per degree and in all) and skills over their limits are cut to
+# the model's first picks instead of failing the attempt.
+tracks:
+  software_data:
+    lead: Lead with the campus software job, then software projects and data work.
+    sections: [education, experience, projects, skills, honors]
+    max_bullets: 12
+    max_bullet_words: 28
+    max_coursework: 4
+    max_coursework_total: 8
+    max_skill_items: 15
+
+  hardware:
+    lead: Lead with the weather-station capstone and the circuits, FPGA, and embedded projects.
+    sections: [education, projects, experience, skills, honors]
+    headings:
+      projects: ENGINEERING PROJECTS
+    max_bullets: 12
+    max_bullet_words: 28
+    max_coursework: 4
+    max_coursework_total: 8
+    max_skill_items: 15
+
+  quantum_research:
+    lead: Lead with the physics minor, quantum coursework, and the quantum simulator project.
+    sections: [education, projects, experience, skills, honors]
+    headings:
+      projects: RESEARCH AND PROJECTS
+    max_bullets: 12
+    max_bullet_words: 28
+    max_coursework: 4
+    max_coursework_total: 8
+    max_skill_items: 15

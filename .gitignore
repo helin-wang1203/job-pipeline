@@ -1,0 +1,18 @@
+.env
+out/
+web/dist/
+*.sqlite
+*.sqlite-*
+*.app-lock
+*.db
+node_modules/
+playwright/.auth/
+profile/experience_bank_draft.md
+.cache/
+ranker/.venv/
+ranker/data/
+__pycache__/
+# Sample alert emails and other personal files used during development
+private/
+# macOS Finder metadata
+.DS_Store

@@ -1,0 +1,53 @@
+# Starter resume structure for life sciences (biology, biochemistry, biophysics), one entry per track in this starter's
+# tracks.yaml. `pnpm run pipeline init --starter life-sciences` copies this to
+# profile/templates/tracks.yaml. Every key is explained in
+# profile.example/templates/tracks.yaml.
+
+headings:
+  education: EDUCATION
+  experience: EXPERIENCE
+  projects: PROJECTS
+  skills: SKILLS
+  honors: HONORS AND AWARDS
+  publications: PUBLICATIONS AND PRESENTATIONS
+
+# Labels for the groups under `skills:` in your bank. A group without a label
+# here is shown under its own name.
+skill_groups:
+  lab techniques: Lab Techniques
+  instruments: Instruments
+  software: Software
+  languages: Programming
+
+tracks:
+  wet_lab:
+    lead: "Lead with research experience and the lab techniques the posting names."
+    sections: [education, experience, projects, skills, publications, honors]
+    headings:
+      experience: RESEARCH EXPERIENCE
+      projects: RESEARCH PROJECTS
+    max_bullets: 12
+    max_bullet_words: 28
+    max_coursework: 4
+    max_coursework_total: 8
+    max_skill_items: 15
+
+  computational_bio:
+    lead: "Lead with analysis and programming work, then the biology it served."
+    sections: [education, projects, experience, skills, publications, honors]
+    headings:
+      projects: RESEARCH AND PROJECTS
+    max_bullets: 12
+    max_bullet_words: 28
+    max_coursework: 4
+    max_coursework_total: 8
+    max_skill_items: 15
+
+  process_quality:
+    lead: "Lead with hands-on lab and process work, and anything done to a written protocol or standard."
+    sections: [education, experience, projects, skills, honors]
+    max_bullets: 12
+    max_bullet_words: 28
+    max_coursework: 4
+    max_coursework_total: 8
+    max_skill_items: 15

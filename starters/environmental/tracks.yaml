@@ -1,0 +1,70 @@
+# Starter tracks for environmental science, climate, and energy. `pnpm run pipeline init --starter environmental`
+# copies this to config/tracks.yaml; then make it yours. The keywords are a
+# starting point, not a complete list: watch what the digest misses and add to
+# them. Every key is explained in config.example/tracks.yaml, and the pattern
+# syntax in config.example/filters.yaml.
+tracks:
+  environmental_science:
+    label: "Environmental science"
+    covers: "field and lab work in ecology, hydrology, geology, air and water quality, and environmental compliance"
+    title_keywords:
+      - environmental scientist
+      - environmental engineer
+      - environmental analyst
+      - environmental specialist
+      - ecologist
+      - hydrologist
+      - geologist
+      - geoscientist
+      - field technician
+      - field scientist
+      - water quality
+      - air quality
+      - sustainability
+      - conservation
+      - natural resources
+      - environmental health
+  climate_energy:
+    label: "Climate & energy"
+    covers: "climate and energy technology: carbon accounting and removal, batteries, the grid, and process engineering"
+    title_keywords:
+      - climate
+      - carbon
+      - energy analyst
+      - energy engineer
+      - renewable
+      - solar
+      - battery
+      - grid
+      - process engineer
+      - chemical engineer
+      - materials engineer
+      - decarbonization
+      - sustainability analyst
+  geospatial_data:
+    label: "Geospatial & data"
+    covers: "GIS, remote sensing, and data analysis for earth and environmental science"
+    simplify_categories: [AI/ML/Data, "Data Science, AI & Machine Learning"]
+    title_keywords:
+      - gis
+      - geospatial
+      - remote sensing
+      - earth observation
+      - data scientist
+      - data analyst
+      - modeler
+      - modeling
+      - research engineer
+
+# A posting is crossover (bridges tracks; listed first) when its title hits
+# both tracks of a pair, or any keyword appears in its title or description.
+crossover_track_pairs:
+  - [environmental_science, geospatial_data]
+crossover_keywords:
+  - life cycle assessment
+  - climate modeling
+  - emissions monitoring
+# Roles that bridge tracks, as examples for the scoring model.
+crossover_examples:
+  - field data collection combined with GIS analysis
+  - remote sensing for emissions or land-use monitoring

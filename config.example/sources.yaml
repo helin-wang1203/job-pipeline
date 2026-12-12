@@ -1,0 +1,127 @@
+# Source-level settings. Paths to third-party files live here (not in code)
+# because upstream repos change layout.
+simplify_newgrad:
+  enabled: true
+  # Verified 2026-10-18: structured listings file on the repo's default branch (dev).
+  listings_url: https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json
+  repo_url: https://github.com/SimplifyJobs/New-Grad-Positions
+  # Which Simplify categories belong to which track is `simplify_categories`
+  # in tracks.yaml. Categories no track lists are dropped.
+  # Simplify's `sponsorship` values that should raise the citizenship badge.
+  citizenship_sponsorship_values:
+    - U.S. Citizenship is Required
+# Monthly "Ask HN: Who is hiring?" threads, via HN's Algolia API (public, no
+# login). Verified 2026-10-18: one search request finds the threads, one
+# items request returns a whole thread (~270 top-level posts).
+hn_whoishiring:
+  enabled: true
+  search_url: https://hn.algolia.com/api/v1/search_by_date?tags=story,author_whoishiring&hitsPerPage=10
+  item_url: https://hn.algolia.com/api/v1/items/{id}
+  thread_title_pattern: "/^Ask HN: Who is hiring\\?/"
+  # Latest N monthly threads. Comments still pass through max_age_days.
+  months: 2
+  # Most posters are startups; treated as this size for filtering and badges.
+  size: startup
+  # Header = text before the first paragraph, split on "|" (or em/en dashes).
+  # Each segment is classified with these lists (pattern syntax as in filters.yaml).
+  role_keywords:
+    - engineer
+    - engineers
+    - engineering
+    - developer
+    - developers
+    - swe
+    - sre
+    - devops
+    - scientist
+    - researcher
+    - analyst
+    - architect
+    - physicist
+    - mathematician
+    - technician
+    - designer
+    - manager
+    - intern
+    - founding
+    - roles
+    - positions
+  location_keywords:
+    - remote
+    - onsite
+    - on-site
+    - on site
+    - hybrid
+    - in-office
+    - in office
+    - relocation
+    - usa
+    - us
+    - u.s.
+    - uk
+    - eu
+    - europe
+    - canada
+    - germany
+    - netherlands
+    - france
+    - india
+    - australia
+    - san francisco
+    - sf
+    - bay area
+    - new york
+    - nyc
+    - seattle
+    - boston
+    - austin
+    - los angeles
+    - chicago
+    - denver
+    - london
+    - berlin
+    - amsterdam
+    - paris
+    - toronto
+    - "/,\\s*[A-Z]{2}\\b/"
+  salary_pattern: "/[$€£]\\s?\\d|\\b\\d{2,3}\\s?k\\b|equity/"
+  employment_keywords: [full-time, full time, fulltime, part-time, part time, contract, contractor, intern, internship, co-op]
+  internship_keywords: [intern, internship, co-op]
+  # Among the post's links, prefer one that looks like a job/apply page.
+  apply_link_pattern: "/jobs?\\b|careers?|apply|greenhouse|lever\\.co|ashbyhq|workable|wellfound|position|opening/"
+# Job-alert emails (LinkedIn, Handshake, Indeed, Wellfound), read from one
+# Gmail label through the Gmail API with read-only access. Only the emails are
+# read: the job pages they link to are never fetched (most need a login), so
+# these postings have a title, company, location, and link but no description.
+# Needs GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET, and GMAIL_REFRESH_TOKEN (see the
+# README); without them this source is skipped. The email itself is never
+# stored: a posting keeps only the site and the Gmail message id.
+#
+# EXPERIMENTAL and off by default: the Gmail sign-in and fetching work, but no
+# site's emails are parsed yet (each parser is written from real samples), so
+# turning this on finds nothing for now.
+email_alerts:
+  enabled: false
+  # The Gmail label your alert emails are filtered into. GMAIL_ALERTS_LABEL overrides it.
+  label: job-alerts
+  # Each run reads emails received in the last N days. Alerts repeat jobs, and
+  # dedupe merges repeats, so a few days of overlap covers a missed run.
+  lookback_days: 3
+  max_messages: 100
+  # Your alerts are searches you set up for entry-level roles, so the
+  # early-career keyword check is skipped, as for SimplifyJobs. Seniority,
+  # years-of-experience, location, and age rules still apply.
+  early_career: true
+  # Sender domain (subdomains match too) -> site. Emails from other senders in
+  # the label are skipped. A site is parsed only once its parser has been
+  # built from real sample emails (src/sources/email-alerts.ts).
+  senders:
+    linkedin.com: linkedin
+    joinhandshake.com: handshake
+    indeed.com: indeed
+    wellfound.com: wellfound
+http:
+  user_agent: "job-pipeline/0.1 (personal new-grad job search; low-volume, 1 req/s)"
+  min_interval_ms: 1000
+  max_retries: 4
+  timeout_ms: 60000

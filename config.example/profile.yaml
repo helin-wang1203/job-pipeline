@@ -1,0 +1,35 @@
+# Who is applying and what for. The scoring and tailoring prompts and the
+# filters read this file; nothing about you is written in the code.
+#
+# These values describe the fictional sample student in
+# profile.example/experience_bank.yaml. Replace all of them with your own.
+
+# You in a phrase, completing "The candidate is …".
+about: a final-year electrical and computer engineering student graduating May 2027
+
+# full_time | internship | both. Which postings the digest, scoring, and
+# labeling show. What counts as an internship is `internship` in filters.yaml.
+seeking: full_time
+
+# When you can start. Leave empty ("") to say nothing.
+start: mid-2027
+
+target_fields:
+  - software engineering
+  - embedded systems
+  - electrical engineering
+  - quantum computing
+
+# true: drop postings whose locations are all outside the US (the lists are
+# `location` in filters.yaml). false: keep every location.
+us_only: false
+
+# Extra things the scoring model should raise as red flags. Seniority, PhD
+# required, citizenship or clearance, and the wrong kind of role are built in.
+# Example: "roles that are mostly sales or support".
+red_flags: []
+
+# Standing instructions for resumes, cover letters, and screening answers,
+# e.g. "At Example Co the candidate's title is Software Engineer."
+# For a hard rule, also add a pattern to banned_patterns in tailoring.yaml.
+tailoring_notes: []

@@ -1,0 +1,29 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "id": "e170b3c0-42c9-4bab-8afb-69c3b2f714b6",
+      "title": "Business Analyst",
+      "location": "New York",
+      "isListed": true,
+      "isRemote": true,
+      "employmentType": "FullTime",
+      "publishedAt": "2026-04-29T19:52:45.413+00:00",
+      "jobUrl": "https://jobs.ashbyhq.com/makai-labs/e170b3c0-42c9-4bab-8afb-69c3b2f714b6",
+      "applyUrl": "https://jobs.ashbyhq.com/makai-labs/e170b3c0-42c9-4bab-8afb-69c3b2f714b6/application",
+      "descriptionPlain": "ABOUT MAKAI\n\nMakai uses best-in-class AI and data to solve real-world operational and strategic challenges at scale. Our Makai Automation Platform consists of a library of pre-built components and modules to facilitate enterprise automation via a unified human-machine teaming interface. Until now, people have had to learn and adapt to software. Makai creates solutions that adapt to people as technology will never be 100% accurate. People are essential for all of our human-machine teaming solutions, as they serve as the final firewall for accuracy and quality.\n\n\n\n\nABOUT THE ROLE\n\nMakai Labs is seeking a talented and highly adaptable Business Analyst to join our team. In this role, you will be responsible for supporting several areas of our lifecycle with new clients:\n\n - You will support the initial discovery process to understand how our clients do their work currently, capturing interview notes and parsing through their existing documentation, as well as documenting their present-day workflows and any associated files and data into comprehensive process diagrams.\n\n - During discovery, you will support the engineering team in understanding and documenting the current IT infrastructure and systems that our clients’ employees use to do their work. If the opportunity presents itself, you will also have the ability to assist the engineering team in building prototypes that align with the early vision of a business solution.\n\n - Once discovery is completed, you will support the te"
+    },
+    {
+      "id": "3d4373e8-e09a-4034-a8e0-d511cef44fc7",
+      "title": "Forward Deployed AI Analyst",
+      "location": "New York",
+      "isListed": true,
+      "isRemote": true,
+      "employmentType": "FullTime",
+      "publishedAt": "2026-09-04T17:29:57.053+00:00",
+      "jobUrl": "https://jobs.ashbyhq.com/makai-labs/3d4373e8-e09a-4034-a8e0-d511cef44fc7",
+      "applyUrl": "https://jobs.ashbyhq.com/makai-labs/3d4373e8-e09a-4034-a8e0-d511cef44fc7/application",
+      "descriptionPlain": "Makai Labs builds AI systems that automate real work inside companies. As a Forward Deployed AI Analyst, you will train with Makai’s engineering, product, and client teams, then embed in one of our client engagements to find the workflows worth automating and build AI agents that handle them. You will work directly with the people who run the business, and your work is done when their teams rely on what you built.\n\n\n\nThis is an early-career role. You will see how a company actually runs from the inside, rapidly become a subject matter expert, and iterate on prototypes to improve their workflows.\n\n\n\n\nRESPONSIBILITIES\n\nYou will spend about your first month in training and shadowing, then take one workflow end to end alongside a Makai lead before working more independently.\n\n\n\nEngagements vary, but most follow the same arc. You start by learning how the work is done today. Discovery tasks include interviewing client Subject Matter Experts (SMEs), reading the documents they work from, and mapping the systems involved. Based on this discovery, you propose what to automate, work with the client team to write the spec, and build a prototype on Makai's platform. Makai engineers support the technical work throughout. If the prototype holds up with client practitioners, you run the rollout and measure productivity and ROI.\n\n\n\nNot every project reaches every stage. Some end at discovery, and some prototypes don't survive user testing. Part of the job is figuring out what won’t work, so "
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+% Resume layout: Times, a large
+% centered name, bold underlined section headings, "Role, Org | Place" lines
+% with dates flush right, and bulleted details.
+%
+% `pnpm run pipeline tailor` fills the {{...}} slots. Everything it inserts is
+% LaTeX-escaped, and the body is built only from the macros below, so restyle
+% by editing them.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{textcomp}
+\usepackage{mathptmx}
+\usepackage[margin=0.6in,top=0.5in,bottom=0.5in]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlist[itemize]{leftmargin=0.5in,labelsep=0.12in,label=\textbullet,itemsep=0pt,parsep=0pt,topsep=0pt,partopsep=0pt}
+
+% Section heading: bold, underlined, all caps.
+\newcommand{\resumesection}[1]{\vspace{7pt}{\large\textbf{\underline{#1}}}\par\vspace{1pt}}
+% One entry line: left text, dates flush right.
+\newcommand{\entryline}[2]{#1\hfill #2\par}
+% Space between entries in a section.
+\newcommand{\entrygap}{\vspace{5pt}}
+
+\begin{document}
+
+\begin{center}
+{\fontsize{24}{28}\selectfont\textbf{ {{name}} }}\par
+\vspace{4pt}
+{\small {{contact}} }\par
+\end{center}
+\vspace{-4pt}
+
+{{body}}
+
+\end{document}

@@ -1,0 +1,52 @@
+# Starter resume structure for environmental science, climate, and energy, one entry per track in this starter's
+# tracks.yaml. `pnpm run pipeline init --starter environmental` copies this to
+# profile/templates/tracks.yaml. Every key is explained in
+# profile.example/templates/tracks.yaml.
+
+headings:
+  education: EDUCATION
+  experience: EXPERIENCE
+  projects: PROJECTS
+  skills: SKILLS
+  honors: HONORS AND AWARDS
+  publications: PUBLICATIONS AND PRESENTATIONS
+
+# Labels for the groups under `skills:` in your bank. A group without a label
+# here is shown under its own name.
+skill_groups:
+  field methods: Field Methods
+  lab techniques: Lab Techniques
+  software: Software & GIS
+  languages: Programming
+
+tracks:
+  environmental_science:
+    lead: "Lead with field and lab experience and the methods the posting names."
+    sections: [education, experience, projects, skills, publications, honors]
+    headings:
+      projects: RESEARCH PROJECTS
+    max_bullets: 12
+    max_bullet_words: 28
+    max_coursework: 4
+    max_coursework_total: 8
+    max_skill_items: 15
+
+  climate_energy:
+    lead: "Lead with technical projects and any work on energy, materials, or emissions."
+    sections: [education, projects, experience, skills, honors]
+    max_bullets: 12
+    max_bullet_words: 28
+    max_coursework: 4
+    max_coursework_total: 8
+    max_skill_items: 15
+
+  geospatial_data:
+    lead: "Lead with mapping, remote sensing, and data analysis work, and the tools used."
+    sections: [education, projects, experience, skills, publications, honors]
+    headings:
+      projects: RESEARCH AND PROJECTS
+    max_bullets: 12
+    max_bullet_words: 28
+    max_coursework: 4
+    max_coursework_total: 8
+    max_skill_items: 15

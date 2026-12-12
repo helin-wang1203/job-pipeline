@@ -1,0 +1,6 @@
+# Model names are config, never hard-coded. Used from Phase 2 onward.
+scoring: claude-haiku-5-5
+tailoring: claude-opus-5-5
+# Local sentence-embedding model (transformers.js), used to pre-rank postings
+# before LLM scoring. Downloaded once into scoring.yaml's embedding.cache_dir.
+embedding: Xenova/all-MiniLM-L6-v2

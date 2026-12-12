@@ -1,0 +1,112 @@
+name: daily
+
+on:
+  schedule:
+    - cron: "0 12 * * *" # 12:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write # push the SQLite file to `state`, and new label batches to main
+
+concurrency:
+  group: daily-pipeline
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      # A copy with no config/ yet (the public template, or a new private copy
+      # before `pnpm run pipeline init` is committed) has nothing to run.
+      - name: Check setup
+        id: setup
+        run: |
+          if [ -f config/profile.yaml ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "No config/ in this repository, so the daily run is skipped. Run \`pnpm run pipeline init\`, fill in config/ and profile/, then commit and push them (in a private copy only)." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - uses: pnpm/action-setup@v4 # version comes from package.json "packageManager"
+        if: steps.setup.outputs.ready == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.setup.outputs.ready == 'true'
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+        if: steps.setup.outputs.ready == 'true'
+
+      # The local embedding model (~25 MB) used to pre-rank postings for scoring.
+      - name: Cache embedding model
+        if: steps.setup.outputs.ready == 'true'
+        uses: actions/cache@v4
+        with:
+          path: .cache/models
+          key: models-${{ hashFiles('config/models.yaml') }}
+
+      - name: Restore state
+        if: steps.setup.outputs.ready == 'true'
+        run: |
+          if git ls-remote --exit-code --heads origin state >/dev/null; then
+            git fetch --depth=1 origin state
+            git show origin/state:pipeline.sqlite > pipeline.sqlite
+            echo "Restored pipeline.sqlite ($(wc -c < pipeline.sqlite) bytes)"
+          else
+            echo "No state branch yet; starting with an empty database."
+          fi
+
+      - name: Run pipeline
+        if: steps.setup.outputs.ready == 'true'
+        run: pnpm run pipeline run
+        env:
+          PIPELINE_DB_PATH: pipeline.sqlite
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DIGEST_TO_EMAIL: ${{ secrets.DIGEST_TO_EMAIL }}
+          DIGEST_FROM_EMAIL: ${{ secrets.DIGEST_FROM_EMAIL }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          # Job-alert emails; the source is skipped while these are unset.
+          GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
+          GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
+          GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
+          GMAIL_ALERTS_LABEL: ${{ vars.GMAIL_ALERTS_LABEL }}
+
+      # The run writes a new label batch once the previous one is fully labeled
+      # (ranker.auto_batch in config/scoring.yaml). Commit it to main so it's
+      # waiting after a git pull. It holds public posting data only.
+      - name: Save label batch
+        if: steps.setup.outputs.ready == 'true'
+        run: |
+          if [ -n "$(git status --porcelain -- profile/labels)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add profile/labels
+            git commit -q -m "labels: new batch (run ${GITHUB_RUN_ID})"
+            git pull -q --rebase origin main
+            git push -q origin HEAD:main
+          fi
+
+      # Runs even if the digest step failed: fetched postings are still valid,
+      # and undigested ones are retried next run. The branch holds a single
+      # commit (force-pushed) so the binary file does not pile up history.
+      - name: Save state
+        if: always() && steps.setup.outputs.ready == 'true' && hashFiles('pipeline.sqlite') != ''
+        run: |
+          mkdir "$RUNNER_TEMP/state" && cp pipeline.sqlite "$RUNNER_TEMP/state/"
+          cd "$RUNNER_TEMP/state"
+          git init -q -b state
+          git add pipeline.sqlite
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "state: run ${GITHUB_RUN_ID}"
+          git push -f -q "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" state
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

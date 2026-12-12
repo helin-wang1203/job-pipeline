@@ -1,0 +1,145 @@
+# Your tracks: the directions you're applying in. Define 1 to 5. An id is
+# lowercase letters, digits, and underscores; the order here is the digest's
+# section order. The same ids are used in watchlist.yaml, sources.yaml
+# (category_tracks), profile/experience_bank.yaml, and
+# profile/templates/tracks.yaml, and each is checked against this file.
+#
+# label: shown in the digest and the app.
+# covers: what the track covers, in a phrase; the scoring model reads it.
+# simplify_categories: categories of the SimplifyJobs new-grad list that
+#   belong to this track (it has Software, "AI/ML/Data", Hardware, Quant, and
+#   a few more; it lists no descriptions, so its category is all there is).
+#
+# Starter sets for other fields (life sciences, data and statistics,
+# environmental) are in starters/; `pnpm run pipeline init --starter <name>`
+# uses one in place of this file.
+#
+# The filters assign a track by keyword hits in the title; LLM scoring then
+# picks the track for the postings it scores.
+#
+# A posting is kept only if its title matches at least one track's keywords
+# (or a curated source like SimplifyJobs supplies a category). The track with
+# the most title hits becomes primary, the runner-up secondary; watchlist
+# track hints break ties. Pattern syntax is described in filters.yaml.
+tracks:
+  software_data:
+    label: Software & Data
+    covers: SWE, mobile, backend, data analysis/engineering, ML-adjacent
+    simplify_categories: [Software, Software Engineering, AI/ML/Data, "Data Science, AI & Machine Learning"]
+    title_keywords:
+      - software
+      - developer
+      - backend
+      - back-end
+      - back end
+      - frontend
+      - front-end
+      - full stack
+      - full-stack
+      - fullstack
+      - mobile
+      - ios
+      - android
+      - react native
+      - data
+      - analytics
+      - analyst
+      - machine learning
+      - ml
+      - computer vision
+      - perception
+      - ai
+      - platform
+      - infrastructure
+      - devops
+      - site reliability
+      - sre
+      - cloud
+      - swe
+      - programmer
+      - application engineer
+      - solutions engineer
+      - forward deployed
+      - member of technical staff # standard SWE/research title at AI startups
+  hardware:
+    label: Hardware (EE / CompE)
+    covers: electrical, computer, embedded, RF, FPGA, test/validation
+    simplify_categories: [Hardware]
+    title_keywords:
+      - electrical
+      - hardware
+      - embedded
+      - firmware
+      - rf
+      - radio
+      - antenna
+      - microwave
+      - fpga
+      - asic
+      - circuit
+      - pcb
+      - power electronics
+      - analog
+      - mixed-signal
+      - digital design
+      - electronics
+      - avionics
+      - signal integrity
+      - computer engineer
+      - test engineer
+      - validation
+      - verification
+      - silicon
+      - semiconductor
+      - controls
+      - comms
+      - communications engineer
+  quantum_research:
+    label: Quantum / Physics / Research
+    covers: quantum computing, physics, applied math, quantitative research
+    simplify_categories: [Quant]
+    title_keywords:
+      - quantum
+      - qubit
+      - physicist
+      - physics
+      - research scientist
+      - research engineer
+      - researcher
+      - applied math
+      - mathematician
+      - quantitative
+      - quant
+      - optics
+      - optical
+      - photonics
+      - laser
+      - cryogenic
+
+# Crossover = bridges tracks; high priority. A posting is crossover when its
+# title hits both tracks of any pair below, or when any keyword appears in
+# its title or description. (Plain "two tracks" would flag every embedded
+# software role, which is not what crossover is for.)
+# ([quantum_research, software_data] is deliberately absent: it flags every
+# "Quantitative Analytics" role. Quantum software is covered by keywords.)
+crossover_track_pairs:
+  - [quantum_research, hardware]
+crossover_keywords:
+  - quantum software
+  - quantum algorithm
+  - quantum algorithms
+  - quantum computing software
+  - quantum control
+  - control electronics
+  - qubit control
+  - quantum hardware
+  - cryogenic electronics
+  - cryo-cmos
+  - photonic integrated
+  - trapped ion
+  - superconducting qubit
+# Roles that bridge tracks, as examples for the scoring model.
+crossover_examples:
+  - quantum control electronics
+  - RF for quantum hardware
+  - FPGA for quantum systems

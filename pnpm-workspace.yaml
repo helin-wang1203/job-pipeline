@@ -1,0 +1,7 @@
+allowBuilds:
+  better-sqlite3: true
+  esbuild: true
+  # CPU binaries ship in the package; the script only downloads optional CUDA files.
+  onnxruntime-node: false
+  # Version-check script only.
+  protobufjs: false
