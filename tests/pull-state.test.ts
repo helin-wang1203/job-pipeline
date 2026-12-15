@@ -3,7 +3,7 @@ import { execFileSync, spawnSync } from "node:child_process";
 import { copyFileSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { Store } from "../src/db/store.js";
 import type { Config } from "../src/config.js";
 import type { LoadedBank } from "../src/scoring/bank.js";
@@ -15,6 +15,10 @@ import { holdLock, lockHolder, lockPath } from "../src/server/lock.js";
 import { pullState, type RunGit } from "../src/pull-state.js";
 import { Reloadable } from "../src/server/reloadable.js";
 import type { LoadedTemplates } from "../src/tailoring/types.js";
+
+// The lock reads a process's start time, which on Windows means starting PowerShell: seconds each
+// time on a busy machine, and several times per test.
+if (process.platform === "win32") vi.setConfig({ testTimeout: 30_000 });
 
 const ROOT = resolve(import.meta.dirname, "..");
 let dir: string;
