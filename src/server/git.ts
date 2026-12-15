@@ -63,8 +63,10 @@ export class GitRemote {
       const porcelain = inside.length
         ? await this.git(["status", "--porcelain=v1", "-z", "--untracked-files=all", "--", ...inside])
         : "";
-      const [ahead, behind, added] = await Promise.all([
-        this.git(["rev-list", "--count", `${remote}..${local}`]),
+      // On its own first: outside a repository `git diff` fails with a different message than the
+      // others, and whichever of three at once failed first would be the error shown.
+      const ahead = await this.git(["rev-list", "--count", `${remote}..${local}`]);
+      const [behind, added] = await Promise.all([
         this.git(["rev-list", "--count", `${local}..${remote}`]),
         this.git(["diff", "--name-only", "--diff-filter=A", `${local}...${remote}`, "--", labelsDir]),
       ]);
