@@ -8,7 +8,7 @@ A pipeline each person runs for themselves. It finds job postings that match the
 
 ## Public code, private copies
 
-This is a public repository (MIT) that holds only code, examples, and docs. Each person uses it through their own **private** copy made from the template, which adds their `config/`, `profile/` (experience bank, templates, labels), `.env`, and the `state` branch.
+This is a public repository (MIT) that holds only code, examples, and docs. Each person uses it through their own **private** copy, a clone pushed to a private repository of their own (not a template copy, which shares no history and so can't pull updates), which adds their `config/`, `profile/` (experience bank, templates, labels), `.env`, and the `state` branch.
 
 - `config/`, `profile/`, `out/`, `private/`, `.env`, and any database never go in the public repository. CI fails a public repository that contains them. The public repository carries `config.example/` and `profile.example/` instead.
 - Changes to the code are made against the examples and the fictional sample bank, so they can be published. A private copy takes them by pulling from the public repository; since the public one never touches `config/` or `profile/`, the pull doesn't conflict with personal files.

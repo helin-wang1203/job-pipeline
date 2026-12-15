@@ -14,8 +14,18 @@ This is a personal project shared as is, with no support promised. See [CLAUDE.m
 
 Your copy holds your experience bank and settings, so it must be **private**.
 
-1. On GitHub, click **Use this template → Create a new repository** and choose **Private**. (A fork of a public repository can't be private, so don't fork.)
-2. Clone your new repository, then:
+1. On GitHub, create a new **empty** repository and choose **Private** (no README, license, or .gitignore). Don't fork, since a fork of a public repository can't be private, and don't use the template button, since a copy made that way shares no history with this repository and can't pull updates from it.
+2. Clone this repository and point it at yours (replace `<you>/<your-repo>`):
+
+   ```sh
+   git clone https://github.com/helin-wang1203/job-pipeline.git my-job-pipeline
+   cd my-job-pipeline
+   git remote rename origin upstream          # this repository, for updates
+   git remote add origin https://github.com/<you>/<your-repo>.git
+   git push -u origin main
+   ```
+
+   Then:
 
    ```sh
    corepack enable                # installs the pnpm version pinned in package.json (needs Node 22 or newer)
@@ -49,7 +59,6 @@ Each tier builds on the one before. `pnpm run pipeline doctor` tells you which o
 Your copy doesn't follow this repository on its own. To take new versions:
 
 ```sh
-git remote add upstream https://github.com/helin-wang1203/job-pipeline.git   # once
 git pull upstream main
 pnpm install
 pnpm run pipeline init      # adds any new example config file; your files are left alone
